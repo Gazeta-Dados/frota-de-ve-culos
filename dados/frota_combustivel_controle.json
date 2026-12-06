@@ -1,0 +1,623 @@
+{
+  "bloco": "combustivel",
+  "titulo": "Frota por UF, Município e Combustível",
+  "arquivos": {
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/junho/d_frota_por_uf_municipio_combustivel_junho_2020.xlsx/@@download/file": {
+      "competencia": "2020-06",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_junho_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "c0f074449e9b485024cd90baebe58747092925d5f49f21b10b8f389e5e1ef9a7",
+      "linhas_longas": 779,
+      "coletado_em": "2026-12-06 17:32:10"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/julho/d_frota_por_uf_municipio_combustivel_julho_2020.xlsx/@@download/file": {
+      "competencia": "2020-07",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_julho_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "d40fbb4292703035d6b2ac278f34d949343de34f021eeb79a0f01d1fe3e4bd79",
+      "linhas_longas": 783,
+      "coletado_em": "2026-12-06 17:32:06"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/agosto/d_frota_por_uf_municipio_combustivel_agosto_2020.xlsx/@@download/file": {
+      "competencia": "2020-08",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_agosto_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "6987d8890a97a6f7b8f175f7614c938f9f40df6c234a72f78418ea5e2dcc13cc",
+      "linhas_longas": 787,
+      "coletado_em": "2026-12-06 17:32:03"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/setembro/d_frota_por_uf_municipio_combustivel_setembro_2020.xlsx/@@download/file": {
+      "competencia": "2020-09",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_setembro_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "e34f164d2ced488aff553202434bac95843286c5f9a69d18daf1781d5e1124ef",
+      "linhas_longas": 787,
+      "coletado_em": "2026-12-06 17:31:59"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/outubro/d_frota_por_uf_municipio_combustivel_outubro_2020.xlsx/@@download/file": {
+      "competencia": "2020-10",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_outubro_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "5c63baaf4e1e33154beef87f09f6bb26a079410af25129ad8908c747b8f55967",
+      "linhas_longas": 788,
+      "coletado_em": "2026-12-06 17:31:56"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/novembro/d_frota_por_uf_municipio_combustivel_novembro_2020.xlsx/@@download/file": {
+      "competencia": "2020-11",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_novembro_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "d3dcc302e8eb79cafce9879b4be1f9237cd2e0c69c79383e10163238b209e5d9",
+      "linhas_longas": 792,
+      "coletado_em": "2026-12-06 17:31:53"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/dezembro/d_frota_por_uf_municipio_combustivel_dezembro_2020.xlsx/@@download/file": {
+      "competencia": "2020-12",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_dezembro_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "67a5c527de1defd570d2d6454f524488850ba243a02de3ef5296ecde0ea4fe92",
+      "linhas_longas": 796,
+      "coletado_em": "2026-12-06 17:31:49"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/janeiro/d_frota_por_uf_municipio_combustivel_janeiro_2021.xlsx/@@download/file": {
+      "competencia": "2021-01",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_janeiro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "1f9bfdee7664d0407327cf9d0a2e53566a8b9daf31a5abe47ef4e5bdf7d7ba3c",
+      "linhas_longas": 797,
+      "coletado_em": "2026-12-06 17:31:46"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/fevereiro/d_frota_por_uf_municipio_combustivel_fevereiro_2021.xlsx/@@download/file": {
+      "competencia": "2021-02",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_fevereiro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "22970228d373ff59460ea29c88a6d631d6208cbbb5208e2ed6acf5909c996af6",
+      "linhas_longas": 802,
+      "coletado_em": "2026-12-06 17:31:42"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/marco/d_frota_por_uf_municipio_combustivel_marco_2021.xlsx/@@download/file": {
+      "competencia": "2021-03",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_marco_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "3fa4feeec178e003ea0ac614a5c4d95c6802dd026a0e0e091c12bde98f542149",
+      "linhas_longas": 804,
+      "coletado_em": "2026-12-06 17:31:38"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/abril/d_frota_por_uf_municipio_combustivel_abril_2021.xlsx/@@download/file": {
+      "competencia": "2021-04",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_abril_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "088682a33be73dc6fff1a44c819548e547d939b3d493ae39d2b3bd0e1a8b5bd6",
+      "linhas_longas": 806,
+      "coletado_em": "2026-12-06 17:31:35"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/maio/d_frota_por_uf_municipio_combustivel_maio_2021.xlsx/@@download/file": {
+      "competencia": "2021-05",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_maio_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "3fc2f78024db4bda2c23a35db1ff85097bf5ca501cc646e5189e31aad63986b9",
+      "linhas_longas": 815,
+      "coletado_em": "2026-12-06 17:31:31"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/junho/d_frota_por_uf_municipio_combustivel_junho_2021.xlsx/@@download/file": {
+      "competencia": "2021-06",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_junho_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "7cc24f46587310efcbaa6163839850069c57d2db0d1bec68f4c9bf45d31079ff",
+      "linhas_longas": 816,
+      "coletado_em": "2026-12-06 17:31:28"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/julho/d_frota_por_uf_municipio_combustivel_julho_2021.xlsx/@@download/file": {
+      "competencia": "2021-07",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_julho_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "09b8a5a00d4928a34d775c59f0d084898084063d3eb3462768fbcafd68242177",
+      "linhas_longas": 817,
+      "coletado_em": "2026-12-06 17:31:24"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/agosto/d_frota_por_uf_municipio_combustivel_agosto_2021.xlsx/@@download/file": {
+      "competencia": "2021-08",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_agosto_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "5d3b0be72ed0b50615abd2fcceb095af5a5b1cd9c68052d003d0a02148c69074",
+      "linhas_longas": 823,
+      "coletado_em": "2026-12-06 17:31:21"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/setembro/d_frota_por_uf_municipio_combustivel_setembro_2021.xlsx/@@download/file": {
+      "competencia": "2021-09",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_setembro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "1322ec62a798bc218cc73643c4a429d1fb7f4db3149ed59e2f9df9f8931ce589",
+      "linhas_longas": 825,
+      "coletado_em": "2026-12-06 17:31:17"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/outubro/d_frota_por_uf_municipio_combustivel_outubro_2021.xlsx/@@download/file": {
+      "competencia": "2021-10",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_outubro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "d39a378df3a36cf26cc4fd9b3e8160e781a563d8b63607d99e0b92532ae46d5e",
+      "linhas_longas": 827,
+      "coletado_em": "2026-12-06 17:31:14"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/novembro/d_frota_por_uf_municipio_combustivel_novembro_2021.xlsx/@@download/file": {
+      "competencia": "2021-11",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_novembro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "2c1e6a0b731b70a9381c0370ddc68b55aeb942fc96271c0030bcc77ded0d72eb",
+      "linhas_longas": 829,
+      "coletado_em": "2026-12-06 17:31:10"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/dezembro/d_frota_por_uf_municipio_combustivel_dezembro_2021.xlsx/@@download/file": {
+      "competencia": "2021-12",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_dezembro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "e61fc333ea93016a4a389de008b271bf4ed076def4de5aef75cccd07e4485f5b",
+      "linhas_longas": 839,
+      "coletado_em": "2026-12-06 17:31:06"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/janeiro/d_frota_por_uf_municipio_combustivel_janeiro_2022.xlsx/@@download/file": {
+      "competencia": "2022-01",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_janeiro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "16595e613e04a9af4bddb7d0ed8b5446ea2c74b75e37b1068285cd1782478e5a",
+      "linhas_longas": 839,
+      "coletado_em": "2026-12-06 17:31:03"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/fevereiro/d_frota_por_uf_municipio_combustivel_fevereiro_2022.xlsx/@@download/file": {
+      "competencia": "2022-02",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_fevereiro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "fd25a914ab25d6330c32065658626f39d51fe9c9daa822817ae9b23fd540f646",
+      "linhas_longas": 845,
+      "coletado_em": "2026-12-06 17:30:59"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/marco/d_frota_por_uf_municipio_combustivel_marco_2022.xlsx/@@download/file": {
+      "competencia": "2022-03",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_marco_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "c79ee8afb1407dc2d73b3c5d4b13024c85cebb624c2b4cc7a8a5ddfc86e3ab10",
+      "linhas_longas": 849,
+      "coletado_em": "2026-12-06 17:30:55"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/abril/d_frota_por_uf_municipio_combustivel_abril_2022.xlsx/@@download/file": {
+      "competencia": "2022-04",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_abril_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "446b7812a483a5ce1953c2e4bc8f8b8d14d8a2a6f4423cebee90f49d1e9daf44",
+      "linhas_longas": 852,
+      "coletado_em": "2026-12-06 17:30:52"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/maio/d_frota_por_uf_municipio_combustivel_maio_2022.xlsx/@@download/file": {
+      "competencia": "2022-05",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_maio_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "99d48e9c699ff2ba39dccd2d0a6bd691ce9a0436f40c059845c6abf45193d0d1",
+      "linhas_longas": 864,
+      "coletado_em": "2026-12-06 17:30:48"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/junho/d_frota_por_uf_municipio_combustivel_junho_2022.xlsx/@@download/file": {
+      "competencia": "2022-06",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_junho_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "b1123d799762f01e4cb7f85213611b986834bd160813399e819f932acfd8fab9",
+      "linhas_longas": 867,
+      "coletado_em": "2026-12-06 17:30:45"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/julho/d_frota_por_uf_municipio_combustivel_julho_2022.xlsx/@@download/file": {
+      "competencia": "2022-07",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_julho_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "bbf6c2a06e7ba38a71ceb71ab6a9837e997f197dad4c3962b0e990c31eeda784",
+      "linhas_longas": 868,
+      "coletado_em": "2026-12-06 17:30:41"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/agosto/d_frota_por_uf_municipio_combustivel_agosto_2022.xlsx/@@download/file": {
+      "competencia": "2022-08",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_agosto_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "2e430f08d898c32ca4f3a2e7caec8724ee68e515a09f1355cebaf8cc65041772",
+      "linhas_longas": 873,
+      "coletado_em": "2026-12-06 17:30:37"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/setembro/d_frota_por_uf_municipio_combustivel_setembro_2022.xlsx/@@download/file": {
+      "competencia": "2022-09",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_setembro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "0bd9989569ede798a5adb694c7c1997da9a542714a11aebf0ef14654818522b8",
+      "linhas_longas": 873,
+      "coletado_em": "2026-12-06 17:30:34"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/outubro/d_frota_por_uf_municipio_combustivel_outubro_2022.xlsx/@@download/file": {
+      "competencia": "2022-10",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_outubro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "6d1efa9553e182066d8f13441cefafd776391d705462c715415e081d33a6c6d7",
+      "linhas_longas": 876,
+      "coletado_em": "2026-12-06 17:30:30"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/novembro/d_frota_por_uf_municipio_combustivel_novembro_2022.xlsx/@@download/file": {
+      "competencia": "2022-11",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_novembro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "8d54fb3f39fe1e83600b4cf0f3f20703626954a02265202f28156c37443b7b48",
+      "linhas_longas": 878,
+      "coletado_em": "2026-12-06 17:30:26"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/dezembro/d_frota_por_uf_municipio_combustivel_dezembro_2022.xlsx/@@download/file": {
+      "competencia": "2022-12",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_dezembro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "e0d8c2f3a08ed77fd67dd4507a9985073a244dc52f3a79a736c23c9e65e44c32",
+      "linhas_longas": 888,
+      "coletado_em": "2026-12-06 17:30:22"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/janeiro/d_frota_por_uf_municipio_combustivel_janeiro_2023.xlsx/@@download/file": {
+      "competencia": "2023-01",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_janeiro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "ae4ce9ca96609a3e2328c7fede5e923699042002e1a03f2a3bb3986f6d44258d",
+      "linhas_longas": 890,
+      "coletado_em": "2026-12-06 17:30:19"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/fevereiro/d_frota_por_uf_municipio_combustivel_fevereiro_2023.xlsx/@@download/file": {
+      "competencia": "2023-02",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_fevereiro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "1bf26ab79d4797c57a55455767cee8d88077978fe9c6c42f29fea451139f7e26",
+      "linhas_longas": 893,
+      "coletado_em": "2026-12-06 17:30:15"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/marco/d_frota_por_uf_municipio_combustivel_marco_2023.xlsx/@@download/file": {
+      "competencia": "2023-03",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_marco_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "a3efbbde075d806586b4b6f49da4caad970a4614706ff7e892b2cd19414d70d3",
+      "linhas_longas": 900,
+      "coletado_em": "2026-12-06 17:30:11"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/abril/d_frota_por_uf_municipio_combustivel_abril_2023.xlsx/@@download/file": {
+      "competencia": "2023-04",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_abril_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "500190766f078d4f8badb624c187e2465c81b538dfaf82510c6adc0a09f98810",
+      "linhas_longas": 903,
+      "coletado_em": "2026-12-06 17:30:08"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/maio/d_frota_por_uf_municipio_combustivel_maio_2023.xlsx/@@download/file": {
+      "competencia": "2023-05",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_maio_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "c84a7f1bd07302f58d32bbf6114ceb54c00c134324b3d0c5efd2a038de83337c",
+      "linhas_longas": 911,
+      "coletado_em": "2026-12-06 17:30:04"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/junho/d_frota_por_uf_municipio_combustivel_junho_2023.xlsx/@@download/file": {
+      "competencia": "2023-06",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_junho_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "0f36aac978d75b5b4f18ed5112912a7c90c1e8b9ee54d44491d8b1f1657ccebc",
+      "linhas_longas": 917,
+      "coletado_em": "2026-12-06 17:30:00"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/julho/d_frota_por_uf_municipio_combustivel_julho_2023.xlsx/@@download/file": {
+      "competencia": "2023-07",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_julho_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "40938a0cd87bbedb2aff21dc26fe96ea252932b305c87a0526c71b3ef6b8178d",
+      "linhas_longas": 924,
+      "coletado_em": "2026-12-06 17:29:57"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/agosto/d_frota_por_uf_municipio_combustivel_agosto_2023.xlsx/@@download/file": {
+      "competencia": "2023-08",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_agosto_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "4d6c9e97f8938cfbabeb9afe1521593d1a4f5b8470d6659345da04399bb37c3b",
+      "linhas_longas": 936,
+      "coletado_em": "2026-12-06 17:29:53"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/setembro/d_frota_por_uf_municipio_combustivel_setembro_2023.xlsx/@@download/file": {
+      "competencia": "2023-09",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_setembro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "2b44ae92718c3c0d1a4f3777bdd97148a662a6aa264a410332dfa356df18a794",
+      "linhas_longas": 945,
+      "coletado_em": "2026-12-06 17:29:49"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/Outubro/d_frota_por_uf_municipio_combustivel_outubro_2023.xlsx/@@download/file": {
+      "competencia": "2023-10",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_outubro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "4ef13871a9ae2818a55bbba0b3de5435d2178f56e41e227269a01b3a83e67c38",
+      "linhas_longas": 950,
+      "coletado_em": "2026-12-06 17:29:45"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/Novembro/d_frota_por_uf_municipio_combustivel_novembro_2023.xlsx/@@download/file": {
+      "competencia": "2023-11",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_novembro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "c47435b413ac195bffd66e55c5e12cee92477543babce06f75920b80dbd347aa",
+      "linhas_longas": 958,
+      "coletado_em": "2026-12-06 17:29:41"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/Dezembro/d_frota_por_uf_municipio_combustivel_dezembro_2023.xlsx/@@download/file": {
+      "competencia": "2023-12",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_dezembro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "1bdb4da52e007b8fa8065cd169dd52423e9974d9bef506ee6997d2aa1758b3bd",
+      "linhas_longas": 976,
+      "coletado_em": "2026-12-06 17:29:37"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Janeiro_2024.xlsx/@@download/file": {
+      "competencia": "2024-01",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Janeiro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "7cbce7e3336e9aa3849849300b0cacc198aa216bfb6f13b268f7f18921d18632",
+      "linhas_longas": 983,
+      "coletado_em": "2026-12-06 17:29:33"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Fevereiro_20241.xlsx/@@download/file": {
+      "competencia": "2024-02",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Fevereiro_20241.xlsx",
+      "formato": "xlsx",
+      "sha256": "0819a5d39ee8bcc4e89492a4051775bdebc90eab058f0850a038e8f92ee540f5",
+      "linhas_longas": 985,
+      "coletado_em": "2026-12-06 17:29:29"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Abril_2024.xlsx/@@download/file": {
+      "competencia": "2024-04",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Abril_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "0500f669db6dceec1692cc495f4f15f46212af5981c2d4fe7db63ddb3b5dfb22",
+      "linhas_longas": 1000,
+      "coletado_em": "2026-12-06 17:29:26"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Maio_2024.xlsx/@@download/file": {
+      "competencia": "2024-05",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Maio_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "1ef2ded08a8d508f3fdc5cebe1df8f0aed4e2b656e14ac28d77b458aacc886e5",
+      "linhas_longas": 1004,
+      "coletado_em": "2026-12-06 17:29:22"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Junho_2024.xlsx/@@download/file": {
+      "competencia": "2024-06",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Junho_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "7d9f3f532805d1e66e5e21b20af7895a4e4a2c8d151db377c45f245542105a67",
+      "linhas_longas": 1007,
+      "coletado_em": "2026-12-06 17:29:15"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Julho_2024.xlsx/@@download/file": {
+      "competencia": "2024-07",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Julho_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "2b3e3f71126c71bf732dbb41898646e2521fb3c08d1b05e42494d991815aba86",
+      "linhas_longas": 1014,
+      "coletado_em": "2026-12-06 17:29:11"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Agosto_2024.xlsx/@@download/file": {
+      "competencia": "2024-08",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Agosto_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "53cdc764a2d9f51ce0f23b5499949e22956de256cc3f6c782b331e4b31f7ceaa",
+      "linhas_longas": 1017,
+      "coletado_em": "2026-12-06 17:29:06"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Setembro_2024.xlsx/@@download/file": {
+      "competencia": "2024-09",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Setembro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "a2c89189e777db5b069b57a07af60d6fcc3059bc34aff1c96d6b2f790f16a18a",
+      "linhas_longas": 1019,
+      "coletado_em": "2026-12-06 17:29:02"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Outubro_2024.xlsx/@@download/file": {
+      "competencia": "2024-10",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Outubro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "98237363f8186eb646918aac3da4f9187f61bd913482af37908323bf0a7debf6",
+      "linhas_longas": 1025,
+      "coletado_em": "2026-12-06 17:28:58"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Novembro_2024.xlsx/@@download/file": {
+      "competencia": "2024-11",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Novembro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "107497e37ffb1bb0b9b1c932be39f0a2f4b2b91a9ecd2e7f0cf64614530d8c72",
+      "linhas_longas": 1031,
+      "coletado_em": "2026-12-06 17:28:54"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Dezembro_20241.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Dezembro_20241.xlsx",
+      "formato": "xlsx",
+      "sha256": "d867dbd0aa100f1fb67bb6d7c797b8e4235e6b5919c8a2e6fba480d810aab231",
+      "linhas_longas": 1042,
+      "coletado_em": "2026-12-06 17:28:46"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Maro_2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Maro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "083202d840f70aa737114dc7729ce302733a4d73117d3369ba9b24d95a78fb27",
+      "linhas_longas": 988,
+      "coletado_em": "2026-12-06 17:28:50"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Janeiro_2025.xlsx/@@download/file": {
+      "competencia": "2025-01",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Janeiro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "f7934081909cf8e86a7142804737f3dc96163cf094e229e3ae463e6b11bcbdb4",
+      "linhas_longas": 1048,
+      "coletado_em": "2026-12-06 17:28:42"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy2_of_D_Frota_por_UF_Municipio_COMBUSTIVEL_Fevereiro_2025.xlsx/@@download/file": {
+      "competencia": "2025-02",
+      "arquivo": "copy2_of_D_Frota_por_UF_Municipio_COMBUSTIVEL_Fevereiro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "7577f625fefa2ee088313d4e46eedd123e61cea940b3c4ed9b7485dffc3a5d7e",
+      "linhas_longas": 1052,
+      "coletado_em": "2026-12-06 17:28:38"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Abril_2025.xlsx/@@download/file": {
+      "competencia": "2025-04",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Abril_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "a400699cd546e658abb07de6e53ffc9068310d420feaab5fa53eead1331dd0f1",
+      "linhas_longas": 1059,
+      "coletado_em": "2026-12-06 17:28:32"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy_of_D_Frota_por_UF_Municipio_COMBUSTIVEL_Maio_2025.xlsx/@@download/file": {
+      "competencia": "2025-05",
+      "arquivo": "copy_of_D_Frota_por_UF_Municipio_COMBUSTIVEL_Maio_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "61bfac05a8772e0a6a1b827eea0c34923bca83addd0b461c659d53a370009055",
+      "linhas_longas": 1066,
+      "coletado_em": "2026-12-06 17:28:28"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Junho_2025.xlsx/@@download/file": {
+      "competencia": "2025-06",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Junho_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "a287277c51d3ec6600dc7abdd12de3805fe8fcd3712b121af707c38be3b4b600",
+      "linhas_longas": 1072,
+      "coletado_em": "2026-12-06 17:28:24"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Julho_2025.xlsx/@@download/file": {
+      "competencia": "2025-07",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Julho_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "f4720b13a3a8d46088e6ab607d6e18f10592aca750aef373b1058326cf8b10b5",
+      "linhas_longas": 1078,
+      "coletado_em": "2026-12-06 17:28:20"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/arquivos-renavam-2025/d_frota_por_uf_municipio_combustivel_agosto_2025-1.xlsx/@@download/file": {
+      "competencia": "2025-08",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_agosto_2025-1.xlsx",
+      "formato": "xlsx",
+      "sha256": "3cff2faf50aa81c85ae8cdb655da1e3d47429ea29b3ae38907c11a8ea66d2c4f",
+      "linhas_longas": 1083,
+      "coletado_em": "2026-12-06 17:28:16"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_setembro_2025.xlsx/@@download/file": {
+      "competencia": "2025-09",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_setembro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "6b0935ac5c822962f164feddf0a705ee63d263aa259bf74477f554645047a733",
+      "linhas_longas": 1086,
+      "coletado_em": "2026-12-06 17:28:12"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Outubro_2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Outubro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "80f89f5989573d18a766cfd17200048c9ce25a51333a0e06cccee63b45b373fa",
+      "linhas_longas": 1096,
+      "coletado_em": "2026-12-06 17:28:03"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy_of_D_Frota_por_UF_Municipio_COMBUSTIVEL_Maro_2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "copy_of_D_Frota_por_UF_Municipio_COMBUSTIVEL_Maro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "958bb33ffe0a30363ffc82b4688b4188f3a1bd48efdb60a27d5dd9a7f133b5b6",
+      "linhas_longas": 1057,
+      "coletado_em": "2026-12-06 17:28:07"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/arquivos-renavam-2025/D_Frota_por_UF_Municipio_COMBUSTIVEL_Novembro_2025.xlsx/@@download/file": {
+      "competencia": "2025-11",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Novembro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "7a83ba73f96aa919ef04628c3102d3413a8ff3e163d78ef13985095f8f2fbb6b",
+      "linhas_longas": 1105,
+      "coletado_em": "2026-12-06 17:27:59"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/arquivos-renavam-2025/D_Frota_por_UF_Municipio_COMBUSTIVEL_Dezembro_2025.xlsx/@@download/file": {
+      "competencia": "2025-12",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Dezembro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "0d011b4b7ef97e013f9a6bc7cb0319b34947b6ced022ce6724569d090a8b89a4",
+      "linhas_longas": 1111,
+      "coletado_em": "2026-12-06 17:27:55"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/D_Frota_por_UF_Municipio_COMBUSTIVEL_Janeiro_2026.xlsx/@@download/file": {
+      "competencia": "2026-01",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Janeiro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "b3b0b582e602df8c122a765be0402724b86fbf0c3c893ef5a0a3d12685da2fb7",
+      "linhas_longas": 1112,
+      "coletado_em": "2026-12-06 17:27:51"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/D_Frota_por_UF_Municipio_COMBUSTIVEL_Fevereiro_2026.xlsx/@@download/file": {
+      "competencia": "2026-02",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Fevereiro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "70509ee6f50cf57362f829093b9eaaac6fc9191bf46cadedba64950cdeb0a326",
+      "linhas_longas": 1115,
+      "coletado_em": "2026-12-06 17:27:47"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/D_Frota_por_UF_Municipio_COMBUSTIVEL_Abril_2026.xlsx/@@download/file": {
+      "competencia": "2026-04",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Abril_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "ea6e97630859bdd06f020d2df6a5fbaf1e45d8cf4f5ad2029dca7c6c8134c05f",
+      "linhas_longas": 1124,
+      "coletado_em": "2026-12-06 17:27:42"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/D_Frota_por_UF_Municipio_COMBUSTIVEL_Maio_2026.xlsx/@@download/file": {
+      "competencia": "2026-05",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Maio_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "3be73893b99a69d26f877daa1f39d72c0b8e1174687f76716ea9cdb940aeb93a",
+      "linhas_longas": 1128,
+      "coletado_em": "2026-12-06 17:27:38"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/D_Frota_por_UF_Municipio_COMBUSTIVEL_Junho_2026.xlsx/@@download/file": {
+      "competencia": "2026-06",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Junho_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "dd7ce65fd4e7b27d6343e82ef8a0504d62db989b157ee2a248bfaa0c952d5748",
+      "linhas_longas": 1140,
+      "coletado_em": "2026-12-06 17:27:34"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/copy_of_D_Frota_por_UF_Municipio_COMBUSTIVEL_Julho_2026.xlsx/@@download/file": {
+      "competencia": "2026-07",
+      "arquivo": "copy_of_D_Frota_por_UF_Municipio_COMBUSTIVEL_Julho_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "0fb5ee889c745495fdeb03e00a307c9ec1a0c9ba9dd213a14d2022d1d2b15b5d",
+      "linhas_longas": 1151,
+      "coletado_em": "2026-12-06 17:27:29"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/D_Frota_por_UF_Municipio_COMBUSTIVEL_Agosto_2026.xlsx/@@download/file": {
+      "competencia": "2026-08",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Agosto_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "3e31c23e62bc076d7db8933b13f9947134164cd9fa1d3e340bdb36213ac99344",
+      "linhas_longas": 1160,
+      "coletado_em": "2026-12-06 17:27:20"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/D_Frota_por_UF_Municipio_COMBUSTIVEL_Maro_2026.xlsx/@@download/file": {
+      "competencia": "2026-08",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Maro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "b9eaab190d1cc3aa85d22e6b6d3f7671a785bf04fee8508efafeea2f439cb2ad",
+      "linhas_longas": 1120,
+      "coletado_em": "2026-12-06 17:27:25"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/D_Frota_por_UF_Municipio_COMBUSTIVEL_Setembro_2026.xlsx/@@download/file": {
+      "competencia": "2026-09",
+      "arquivo": "D_Frota_por_UF_Municipio_COMBUSTIVEL_Setembro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "a2990092b9740312f3ad6de0ebe867ec6a657f5c487876160a4ff6cfd8112733",
+      "linhas_longas": 1163,
+      "coletado_em": "2026-12-06 17:27:16"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/d_frota_por_uf_municipio_combustivel_outubro_2026.xlsx/@@download/file": {
+      "competencia": "2026-10",
+      "arquivo": "d_frota_por_uf_municipio_combustivel_outubro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "5ffce17454ad2f18cc7056cb61e1dbab3020c2f32b2565af5eccd3af2cfa49d1",
+      "linhas_longas": 1168,
+      "coletado_em": "2026-12-06 17:27:12"
+    }
+  },
+  "ultimo_mes_competencia": "2026-10"
+}
