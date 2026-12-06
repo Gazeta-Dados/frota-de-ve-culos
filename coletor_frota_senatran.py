@@ -46,6 +46,9 @@ from bs4 import BeautifulSoup
 MODO_EXECUCAO = os.getenv("MODO_EXECUCAO", "mensal").strip().lower()
 IGNORAR_CHECKPOINT = os.getenv("IGNORAR_CHECKPOINT", "false").strip().lower() == "true"
 BLOCO_FROTA = os.getenv("BLOCO_FROTA", "todos").strip().lower()
+ANO_ALVO = int(os.getenv("ANO_ALVO", "0") or 0)
+MES_ALVO = int(os.getenv("MES_ALVO", "0") or 0)
+WORKER = os.getenv("FROTA_WORKER", "false").lower() == "true"
 ANO_INICIAL_HISTORICO = int(os.getenv("ANO_INICIAL_HISTORICO", "2020") or 2020)
 URL_BASE_FROTA = os.getenv(
     "URL_BASE_FROTA",
@@ -56,7 +59,7 @@ AGORA = datetime.now()
 ANO_ATUAL = AGORA.year
 MES_ATUAL = AGORA.month
 
-PASTA_DADOS = "dados"
+PASTA_DADOS = os.getenv("PASTA_DADOS", "dados")
 os.makedirs(PASTA_DADOS, exist_ok=True)
 
 FONTE = "Senatran / Ministério dos Transportes - Frota de Veículos"
@@ -168,18 +171,24 @@ def carregar_json(caminho, padrao):
 
 def salvar_json(caminho, dados):
     os.makedirs(os.path.dirname(caminho), exist_ok=True)
-    with open(caminho, "w", encoding="utf-8") as f:
+    temporario = caminho + ".tmp"
+    with open(temporario, "w", encoding="utf-8") as f:
         json.dump(dados, f, ensure_ascii=False, indent=2)
+    os.replace(temporario, caminho)
 
 
 def salvar_df_csv(caminho, df):
     os.makedirs(os.path.dirname(caminho), exist_ok=True)
-    if caminho.endswith(".gz"):
+    destino = caminho
+    caminho = caminho + ".tmp.gz" if destino.endswith(".gz") else caminho + ".tmp"
+    if destino.endswith(".gz"):
         # mtime=0 deixa o .gz idêntico quando o conteúdo não muda (evita commits vazios)
         df.to_csv(caminho, index=False, encoding="utf-8",
                   compression={"method": "gzip", "mtime": 0})
     else:
         df.to_csv(caminho, index=False, encoding="utf-8-sig")
+    os.replace(caminho, destino)
+    caminho = destino
     tamanho_mb = os.path.getsize(caminho) / (1024 * 1024)
     if tamanho_mb > LIMITE_ALERTA_MB:
         print(f"::warning::{caminho} tem {tamanho_mb:.1f} MB; o GitHub recusa arquivos acima de 100 MB.")
@@ -241,12 +250,15 @@ def url_para_download(url):
 
 def classificar_bloco(texto):
     t = texto_para_busca(texto)
-    if "marca" in t or "modelo" in t:
-        return "marca_modelo"
-    if "fabricac" in t:
+    if "fabricac" in t or re.search(r"\bano fab", t):
         return "ano_fabricacao"
+    if "marca" in t:
+        return "marca_modelo"
     if "combust" in t:
         return "combustivel"
+    # Não confundir restrições e tipos de eixos com a tabela principal por tipo.
+    if any(p in t for p in ("restric", "especie", "eixos")):
+        return None
     if "munic" in t and "tipo" in t:
         return "municipio_tipo"
     if "tipo" in t:
@@ -334,6 +346,8 @@ def deduplicar_formatos(itens):
 
 
 def anos_alvo():
+    if ANO_ALVO:
+        return [ANO_ALVO]
     if MODO_EXECUCAO == "historico_completo":
         return list(range(ANO_INICIAL_HISTORICO, ANO_ATUAL + 1))
     # A Senatran publica com 1 a 2 meses de atraso: no 1º trimestre, olha também o ano anterior
@@ -382,7 +396,8 @@ def eh_coluna_chave(valor_norm):
     v = re.sub(r"[^a-z0-9 ]+", " ", valor_norm).strip()
     v = re.sub(r"\s+", " ", v)
     return (
-        v in ("uf", "sigla uf", "estado", "unidade da federacao", "unidade federativa", "unidade federacao")
+        v in ("uf", "sigla uf", "estado", "unidade da federacao", "unidade federativa", "unidade federacao",
+              "grandes regioes e unidades da federacao")
         or re.fullmatch(r"(nome (do )?)?municipios?( \w+)?", v) is not None and " e " not in f" {v} "
     )
 
@@ -399,6 +414,8 @@ def nomes_colunas(valores):
     nomes = []
     for i, v in enumerate(valores):
         s = slug_coluna(v) if v is not None and not (isinstance(v, float) and pd.isna(v)) else ""
+        if s == "grandes_regioes_e_unidades_da_federacao":
+            s = "uf"
         s = s or f"coluna_{i + 1}"
         base, n = s, 2
         while s in nomes:
@@ -511,7 +528,40 @@ def ler_tabelas(caminho, formato, origem):
                 yield from ler_tabelas(destino, detectar_formato(destino), f"{origem}/{info.filename}")
         return
 
-    if formato in ("xlsx", "xls", "ods"):
+    if formato == "xlsx":
+        # Filtra o ES durante a leitura XML; não materializa milhões de linhas nacionais.
+        from openpyxl import load_workbook
+        with open(caminho, "rb") as entrada:
+            workbook = load_workbook(entrada, read_only=True, data_only=True)
+            try:
+                for aba in workbook:
+                    linhas = aba.iter_rows(values_only=True)
+                    colunas = None
+                    for linha in islice(linhas, 40):
+                        if eh_linha_cabecalho([normalizar_chave(v) for v in linha if v is not None]):
+                            colunas = nomes_colunas(linha)
+                            break
+                    if colunas is None:
+                        continue
+                    escopo, col_uf = definir_escopo(colunas)
+                    indice_uf = colunas.index(col_uf) if col_uf else None
+                    lote = []
+                    for linha in linhas:
+                        if not any(v is not None for v in linha):
+                            continue
+                        if indice_uf is not None and normalizar_chave(linha[indice_uf]) not in VALORES_UF_ES:
+                            continue
+                        lote.append(linha)
+                        if len(lote) == 25000:
+                            yield f"{origem}#{aba.title}", pd.DataFrame(lote, columns=colunas), escopo
+                            lote = []
+                    if lote:
+                        yield f"{origem}#{aba.title}", pd.DataFrame(lote, columns=colunas), escopo
+            finally:
+                workbook.close()
+        return
+
+    if formato in ("xls", "ods"):
         engine = {"xlsx": "openpyxl", "xls": "xlrd", "ods": "odf"}[formato]
         abas = pd.read_excel(caminho, sheet_name=None, header=None, dtype=str, engine=engine)
         for nome_aba, bruto in abas.items():
@@ -729,6 +779,8 @@ def gerar_tabela_cidades_marca_modelo():
 
 
 def gerar_saidas_derivadas(bloco):
+    if WORKER:
+        return
     gerar_resumo(bloco)
     if bloco == "marca_modelo":
         gerar_tabela_cidades_marca_modelo()
@@ -756,7 +808,7 @@ def processar_bloco(bloco, itens):
         competencias = competencias[:1]
     print(f"   Competências no escopo: {', '.join(competencias)}")
 
-    novos_por_ano = defaultdict(list)
+    # Cada competência só vira checkpoint depois de gravada integralmente.
     mais_recente = None
     erros = 0
 
@@ -820,13 +872,11 @@ def processar_bloco(bloco, itens):
             continue
 
         ano = int(comp[:4])
-        novos_por_ano[ano].append(pd.concat(longos, ignore_index=True))
+        atualizar_serie(bloco, ano, pd.concat(longos, ignore_index=True))
         controle["arquivos"].update(registros)
+        salvar_json(caminho_controle(bloco), controle)
         if mais_recente is None or comp > mais_recente[0]:
             mais_recente = (comp, largos)
-
-    for ano, partes in novos_por_ano.items():
-        atualizar_serie(bloco, ano, pd.concat(partes, ignore_index=True))
 
     if mais_recente and mais_recente[0] >= controle.get("ultimo_mes_competencia", ""):
         comp, largos = mais_recente
@@ -835,7 +885,7 @@ def processar_bloco(bloco, itens):
         controle["ultimo_mes_competencia"] = comp
         print(f"   [ÚLTIMO MÊS] frota_{bloco}_ultimo_mes.csv ({comp})")
 
-    if novos_por_ano:
+    if mais_recente:
         controle["arquivos"] = dict(sorted(controle["arquivos"].items(), key=lambda kv: kv[1]["competencia"]))
         salvar_json(caminho_controle(bloco), controle)
 
@@ -861,11 +911,15 @@ def main():
     for ano in anos_alvo():
         catalogo.extend(localizar_arquivos_ano(ano))
 
+    if MES_ALVO:
+        catalogo = [it for it in catalogo if it["mes_num"] == MES_ALVO]
+
     total_erros = 0
     for b in blocos:
         total_erros += processar_bloco(b, [it for it in catalogo if it["bloco"] == b])
 
     print(f"\n[FROTA] Fim. Erros: {total_erros}.")
+    return 1 if total_erros else 0
 
 
 if __name__ == "__main__":
