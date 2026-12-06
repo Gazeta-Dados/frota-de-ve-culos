@@ -1,0 +1,623 @@
+{
+  "arquivos": {
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/outubro/f_frota_por_uf_municipio_ano_fab_mod_outubro_2020.xlsx/@@download/file": {
+      "competencia": "2020-10",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_outubro_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "2469a2ce4bd07ca3a02f474d6d01082bd7406ef0821eb8870f67768e41170b94",
+      "linhas_longas": 9583,
+      "coletado_em": "2026-12-06 20:20:38"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/novembro/f_frota_por_uf_municipio_ano_fab_mod_novembro_2020.xlsx/@@download/file": {
+      "competencia": "2020-11",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_novembro_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "3e7a495a8dd96c5acc1c99930f5080da23fddb8e0541a3f4e3c6b505ecfba4f0",
+      "linhas_longas": 9676,
+      "coletado_em": "2026-12-06 20:21:47"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/dezembro/f_frota_por_uf_municipio_ano_fab_mod_dezembro_2020.xlsx/@@download/file": {
+      "competencia": "2020-12",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_dezembro_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "8bf07cb8f0c3278f7bb531a8eb11d7cd53e3b2b99b6660b2b4d78f69fafc77cf",
+      "linhas_longas": 9675,
+      "coletado_em": "2026-12-06 20:23:06"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/junho/f_frota_por_uf_municipio_ano_fab_mod_junho_2020.xlsx/@@download/file": {
+      "competencia": "2020-06",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_junho_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "3de942fd2b4b6a9124bb9d3376cf37f75117864418e551720a0ff39f378f8f61",
+      "linhas_longas": 9559,
+      "coletado_em": "2026-12-06 20:16:15"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/julho/f_frota_por_uf_municipio_ano_fab_mod_julho_2020.xlsx/@@download/file": {
+      "competencia": "2020-07",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_julho_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "15dca1021dfa7b214f35526be5c67c76bca4b6f8136c3fda93a82195ada79476",
+      "linhas_longas": 9620,
+      "coletado_em": "2026-12-06 20:17:17"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/agosto/f_frota_por_uf_municipio_ano_fab_mod_agosto_2020.xlsx/@@download/file": {
+      "competencia": "2020-08",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_agosto_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "d74dcaeb0a6020976b3c759e55e86ff32a6eabd0a4bfdacfbe3c8e8ec63b330d",
+      "linhas_longas": 9573,
+      "coletado_em": "2026-12-06 20:17:13"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/setembro/f_frota_por_uf_municipio_ano_fab_mod_setembro_2020.xlsx/@@download/file": {
+      "competencia": "2020-09",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_setembro_2020.xlsx",
+      "formato": "xlsx",
+      "sha256": "f88257416f4e29cda7b61b95693c8828601db4839c1d4567daf1916e9d9b1f47",
+      "linhas_longas": 9594,
+      "coletado_em": "2026-12-06 20:18:47"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/janeiro/f_frota_por_uf_municipio_ano_fab_mod_janeiro_2021.xlsx/@@download/file": {
+      "competencia": "2021-01",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_janeiro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "3110f5e5690c2cd436e9caddf9985921f686d00b1f540eacbcf3f4af89ce8f09",
+      "linhas_longas": 9678,
+      "coletado_em": "2026-12-06 20:23:20"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/outubro/f_frota_por_uf_municipio_ano_fab_mod_outubro_2021.xlsx/@@download/file": {
+      "competencia": "2021-10",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_outubro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "c7dfeb1b201abc8063a3c0f38b3d306e4644600c56b53dd1dbe05bf6d0057eaa",
+      "linhas_longas": 9816,
+      "coletado_em": "2026-12-06 20:32:15"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/novembro/f_frota_por_uf_municipio_ano_fab_modelo_novembro_2021.xlsx/@@download/file": {
+      "competencia": "2021-11",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_modelo_novembro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "ae00f3c2fc2cc8e192b5823d018269bf695a36772c511c722b07f959030fe276",
+      "linhas_longas": 9824,
+      "coletado_em": "2026-12-06 20:33:08"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/dezembro/f_frota_por_uf_municipio_ano_fab_mod_dezembro_2021.xlsx/@@download/file": {
+      "competencia": "2021-12",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_dezembro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "8abebb0c4cd41f77e0b944012005743d8d73f90d3c7b249ae11d57bc51e50f5f",
+      "linhas_longas": 9882,
+      "coletado_em": "2026-12-06 20:33:05"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/fevereiro/f_frota_por_uf_municipio_ano_fab_mod_fevereiro_2021.xlsx/@@download/file": {
+      "competencia": "2021-02",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_fevereiro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "f280c6958265e59b289af0647b03afab8a67ebaa819c921b728633c3ac9d8351",
+      "linhas_longas": 9735,
+      "coletado_em": "2026-12-06 20:23:15"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/marco/f_frota_por_uf_municipio_ano_fab_mod_marco_2021.xlsx/@@download/file": {
+      "competencia": "2021-03",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_marco_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "25d680f02db5e4ce3fbe14c81d11a4fe41947b233f6fd2ccabf3bce1f67f5648",
+      "linhas_longas": 9788,
+      "coletado_em": "2026-12-06 20:24:10"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/abril/f_frota_por_uf_municipio_ano_fab_mod_abril_2021.xlsx/@@download/file": {
+      "competencia": "2021-04",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_abril_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "eac2a5bbea37fc5f688dac4ba1dd9d73135dd6ff32c699de34cbdedc039b0e2a",
+      "linhas_longas": 9832,
+      "coletado_em": "2026-12-06 20:26:39"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/maio/f_frota_por_uf_municipio_ano_fab_mod_maio_2021.xlsx/@@download/file": {
+      "competencia": "2021-05",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_maio_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "e479f321507a2daaa0f9b97e2ed650a13573c6917c3429eef3cef003a07654e2",
+      "linhas_longas": 9812,
+      "coletado_em": "2026-12-06 20:27:32"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/junho/f_frota_por_uf_municipio_ano_fab_mod_junho_2021.xlsx/@@download/file": {
+      "competencia": "2021-06",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_junho_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "a0bb87c2147b05d596efba076c1b5666b3ef264a04a01174a74ac45e575dd36d",
+      "linhas_longas": 9825,
+      "coletado_em": "2026-12-06 20:27:40"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/julho/f_frota_por_uf_municipio_ano_fab_mod_julho_2021.xlsx/@@download/file": {
+      "competencia": "2021-07",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_julho_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "4527a1e5947402ae3bdad9c2327fe3a57f78c79e025d6abed39f02d0603df039",
+      "linhas_longas": 9810,
+      "coletado_em": "2026-12-06 20:28:06"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/agosto/f_frota_por_uf_municipio_ano_fab_mod_agosto_2021.xlsx/@@download/file": {
+      "competencia": "2021-08",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_agosto_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "2671e8902f656ead633287ab944000676d0696cad10a91695f3433aa2418ca2f",
+      "linhas_longas": 9817,
+      "coletado_em": "2026-12-06 20:30:05"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/setembro/f_frota_por_uf_municipio_ano_fab_mod_setembro_2021.xlsx/@@download/file": {
+      "competencia": "2021-09",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_setembro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "a00ff0f02cdfde9aafbbbe3ded5abce125c80fad9b61ab6acdad8ad78a86d6c0",
+      "linhas_longas": 9834,
+      "coletado_em": "2026-12-06 20:30:44"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/janeiro/f_frota_por_uf_municipio_ano_fab_mod_janeiro_2022.xlsx/@@download/file": {
+      "competencia": "2022-01",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_janeiro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "3c04e41a9960fddbdb1902da2c71dce78016fbe41027dc063c69b6a8960748a9",
+      "linhas_longas": 9882,
+      "coletado_em": "2026-12-06 20:34:10"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/outubro/f_frota_por_uf_municipio_ano_fab_mod_outubro_2022.xlsx/@@download/file": {
+      "competencia": "2022-10",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_outubro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "521148d5fd0da1142d781a287a82c7cfcde765429f80bca5712f8a498d90f81f",
+      "linhas_longas": 10028,
+      "coletado_em": "2026-12-06 20:43:06"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/novembro/f_frota_por_uf_municipio_ano_fab_mod_novembro_2022.xlsx/@@download/file": {
+      "competencia": "2022-11",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_novembro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "dac1a8f729b0820f00b855d86c5e601361d677c6df40384ab294dc96a11c5dc7",
+      "linhas_longas": 10039,
+      "coletado_em": "2026-12-06 20:43:56"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/dezembro/f_frota_por_uf_municipio_ano_fab_mod_dezembro_2022.xlsx/@@download/file": {
+      "competencia": "2022-12",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_dezembro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "e0de5c4c334a350ddbac75e0292449c8e83808b8075f939d943306a0ce8d6a6d",
+      "linhas_longas": 10025,
+      "coletado_em": "2026-12-06 20:44:31"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/fevereiro/f_frota_por_uf_municipio_ano_fab_mod_fevereiro_2022.xlsx/@@download/file": {
+      "competencia": "2022-02",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_fevereiro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "f4db5887b40b5de6e87d595a6463f5cf803dd87eef38bcbd7425a22211f092fc",
+      "linhas_longas": 9945,
+      "coletado_em": "2026-12-06 20:35:18"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/marco/f_frota_por_uf_municipio_ano_fab_mod_marco_2022.xlsx/@@download/file": {
+      "competencia": "2022-03",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_marco_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "417bb4b3e7c05b854dca77cc2e6006a4945775d6f056d5dc3a0a662c377d9cf4",
+      "linhas_longas": 9976,
+      "coletado_em": "2026-12-06 20:35:28"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/abril/f_frota_por_uf_municipio_ano_fab_modelo_abril_2022.xlsx/@@download/file": {
+      "competencia": "2022-04",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_modelo_abril_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "f1569492b6da75f7dbbd9f71cc4bbab58fa5022f4bc84f5ffca70ab8dc854005",
+      "linhas_longas": 9970,
+      "coletado_em": "2026-12-06 20:37:30"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/maio/f_frota_por_uf_municipio_ano_fab_mod_maio_2022.xlsx/@@download/file": {
+      "competencia": "2022-05",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_maio_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "ec5d69894724e79bbb3adc7cb7645b5692bc5fb62053fe7de5f3596cfcc4864e",
+      "linhas_longas": 9979,
+      "coletado_em": "2026-12-06 20:38:00"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/junho/f_frota_por_uf_municipio_ano_fab_mod_junho_2022.xlsx/@@download/file": {
+      "competencia": "2022-06",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_junho_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "a1f440d2b02027ec1ac69fb06d5adb096a34c1d7a367cb8ef2aaa650ed11dbc4",
+      "linhas_longas": 10012,
+      "coletado_em": "2026-12-06 20:38:37"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/julho/f_frota_por_uf_municipio_ano_fab_mod_julho_2022.xlsx/@@download/file": {
+      "competencia": "2022-07",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_julho_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "e2ed2f28ec9c64f3bf7df7a8da217a53d1afae1a3d17722e2e515fe6b08508de",
+      "linhas_longas": 9983,
+      "coletado_em": "2026-12-06 20:39:27"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/agosto/f_frota_por_uf_municipio_ano_fab_mod_agosto_2022.xlsx/@@download/file": {
+      "competencia": "2022-08",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_agosto_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "4ad426134488c64522b56fa972eb90a68817d941601a6e010811b76f69136e9c",
+      "linhas_longas": 10023,
+      "coletado_em": "2026-12-06 20:40:17"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/setembro/f_frota_por_uf_municipio_ano_fab_mod_setembro_2022.xlsx/@@download/file": {
+      "competencia": "2022-09",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_setembro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "f3676310689dd5b192d90b1cd0bff63cd02713f93a866de6e9bd4c3a0fb3b211",
+      "linhas_longas": 10039,
+      "coletado_em": "2026-12-06 20:43:24"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/janeiro/f_frota_por_uf_municipio_ano_fab_mod_janeiro_2023.xlsx/@@download/file": {
+      "competencia": "2023-01",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_janeiro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "e0162de4e01272b51dd243a985029da19e6890c7d88f3d757c12c1d0aca15499",
+      "linhas_longas": 10074,
+      "coletado_em": "2026-12-06 20:45:22"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/Outubro/f_frota_por_uf_municipio_ano_fab_mod_outubro_2023.xlsx/@@download/file": {
+      "competencia": "2023-10",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_outubro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "b23ede16f9eb6071c0e38afa5292bf2f1e6045b958fc17d76042a2bae6f2adb1",
+      "linhas_longas": 10218,
+      "coletado_em": "2026-12-06 20:48:59"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/Novembro/f_frota_por_uf_municipio_ano_fab_mod_novembro_2023.xlsx/@@download/file": {
+      "competencia": "2023-11",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_novembro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "b69cddf54dbf50ed397565378d640ec7be8bb32ad5661e69ac90b2e27444b607",
+      "linhas_longas": 10232,
+      "coletado_em": "2026-12-06 20:49:14"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/Dezembro/f_frota_por_uf_municipio_ano_fab_mod_dezembro_2023.xlsx/@@download/file": {
+      "competencia": "2023-12",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_dezembro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "b9b156a31bd3a3e05db34cb80c2a04f9dd5a70878b868782946a1bfcd4451b5c",
+      "linhas_longas": 10266,
+      "coletado_em": "2026-12-06 20:49:26"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/fevereiro/f_frota_por_uf_municipio_ano_fab_mod_fevereiro_2023.xlsx/@@download/file": {
+      "competencia": "2023-02",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_fevereiro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "c023d30c1a327ec5111c270dbdbc26383686051105e6e05c761876d463c396e8",
+      "linhas_longas": 10113,
+      "coletado_em": "2026-12-06 20:45:20"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/marco/f_frota_por_uf_municipio_ano_fab_mod_marco_2023.xlsx/@@download/file": {
+      "competencia": "2023-03",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_marco_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "78290706acb531844ec1f6ce5bf4f636d2812ac47f076f6d17168d6a5a8279ad",
+      "linhas_longas": 10158,
+      "coletado_em": "2026-12-06 20:45:33"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/abril/f_frota_por_uf_municipio_ano_fab_mod_abril_2023.xlsx/@@download/file": {
+      "competencia": "2023-04",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_abril_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "5ec02361616326ca34efd01abe0e31b2c3766bd9d470be20d448c7804c3503f3",
+      "linhas_longas": 10142,
+      "coletado_em": "2026-12-06 20:46:43"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/maio/f_frota_por_uf_municipio_ano_fab_mod_maio_2023.xlsx/@@download/file": {
+      "competencia": "2023-05",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_maio_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "c01edb5615289976cffeb6db51a97cec0c91870d87918b33db322118b43e8e1e",
+      "linhas_longas": 10163,
+      "coletado_em": "2026-12-06 20:46:38"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/junho/f_frota_por_uf_municipio_ano_fab_mod_junho_2023.xlsx/@@download/file": {
+      "competencia": "2023-06",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_junho_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "45801d702dc4924cc1d93fa50ca70a2f17a276edcb4d0cb659efce36fe309735",
+      "linhas_longas": 10214,
+      "coletado_em": "2026-12-06 20:46:56"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/julho/f_frota_por_uf_municipio_ano_fab_mod_julho_2023.xlsx/@@download/file": {
+      "competencia": "2023-07",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_julho_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "04932405ce965ea90c449d8acbb81ee84b7ebfddc629374f9a0e196f527a729f",
+      "linhas_longas": 10168,
+      "coletado_em": "2026-12-06 20:47:57"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/agosto/f_frota_por_uf_municipio_ano_fab_mod_agosto_2023.xlsx/@@download/file": {
+      "competencia": "2023-08",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_agosto_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "e5ff154c88259d185a607977ac4a67167a86e183e95dd183e42c537c66539dc4",
+      "linhas_longas": 10208,
+      "coletado_em": "2026-12-06 20:47:56"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/setembro/f_frota_por_uf_municipio_ano_fab_mod_setembro_2023.xlsx/@@download/file": {
+      "competencia": "2023-09",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_setembro_2023.xlsx",
+      "formato": "xlsx",
+      "sha256": "356581257f33d75ebfc670bdad344e78b368a07d24a6df1812efcc36b0ed3c90",
+      "linhas_longas": 10179,
+      "coletado_em": "2026-12-06 20:48:12"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Janeiro_2024.xlsx/@@download/file": {
+      "competencia": "2024-01",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Janeiro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "15d4c833222896f94c89b8c0d8ac9cba582c64407beb87741a6d68c3d9f843ab",
+      "linhas_longas": 10281,
+      "coletado_em": "2026-12-06 20:49:14"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Outubro_2024.xlsx/@@download/file": {
+      "competencia": "2024-10",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Outubro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "69faf80b13c93d7f1b5e972b8e9044bf7ee03c2f7d3c27a5491b7e97291c2d68",
+      "linhas_longas": 10410,
+      "coletado_em": "2026-12-06 20:51:48"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Novembro_2024.xlsx/@@download/file": {
+      "competencia": "2024-11",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Novembro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "ed0411abc80645dc376536f178623b4314cfcbd9141b412f79159b7dd4af9997",
+      "linhas_longas": 10395,
+      "coletado_em": "2026-12-06 20:52:57"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Dezembro_2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Dezembro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "4067fba11d81703d30fca57fc28b331b94933ddb1c8e072dcd322150e80f8676",
+      "linhas_longas": 10418,
+      "coletado_em": "2026-12-06 20:53:56"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maro_20241.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maro_20241.xlsx",
+      "formato": "xlsx",
+      "sha256": "41edb6fdaad43f90a8aab3fbdecb171382b1478c67445ef6a01f7a81e59fb833",
+      "linhas_longas": 10347,
+      "coletado_em": "2026-12-06 20:54:54"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Fevereiro_2024.xlsx/@@download/file": {
+      "competencia": "2024-02",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Fevereiro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "cc55355ac07c232fe9d6fe001e88bf393e9ba07df6ef4a6cdeb751e1947e4505",
+      "linhas_longas": 10310,
+      "coletado_em": "2026-12-06 20:49:36"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Abril_2024.xlsx/@@download/file": {
+      "competencia": "2024-04",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Abril_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "ece14621d82be8b6c1833f23c4d2c23c4b226de6aa34a175ad224242e8778e33",
+      "linhas_longas": 10362,
+      "coletado_em": "2026-12-06 20:50:30"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maio_2024.xlsx/@@download/file": {
+      "competencia": "2024-05",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maio_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "b4cedc423e2e447e950bb592e17c16dfaaba4a4e669363827bacd9c5afd5c801",
+      "linhas_longas": 10391,
+      "coletado_em": "2026-12-06 20:50:21"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Junho_2024.xlsx/@@download/file": {
+      "competencia": "2024-06",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Junho_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "b0637f494266700790ad04285ad8435fe863f1b55b1df8cdc8dd6ac8d7b528ff",
+      "linhas_longas": 10368,
+      "coletado_em": "2026-12-06 20:50:43"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Julho_2024.xlsx/@@download/file": {
+      "competencia": "2024-07",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Julho_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "5f0cf3ee7316896c936fda860f0914c93882f03a2f423bdc052f68169716f680",
+      "linhas_longas": 10387,
+      "coletado_em": "2026-12-06 20:50:42"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy_of_F_Frota_por_UF_Municipio_ANO_FAB_MOD_Agosto_2024.xlsx/@@download/file": {
+      "competencia": "2024-08",
+      "arquivo": "copy_of_F_Frota_por_UF_Municipio_ANO_FAB_MOD_Agosto_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "a394d1abaa52ff5c02c0ac88e53d79b2cc30ae6661b7d79505b5a14e23762b2c",
+      "linhas_longas": 10373,
+      "coletado_em": "2026-12-06 20:51:20"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Setembro_2024.xlsx/@@download/file": {
+      "competencia": "2024-09",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Setembro_2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "bc868bb401895f8a10da0533974adff3d6cfaedd180475e9b51ce912ce0dc2ed",
+      "linhas_longas": 10378,
+      "coletado_em": "2026-12-06 20:51:44"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Janeiro_2025.xlsx/@@download/file": {
+      "competencia": "2025-01",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Janeiro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "a323830e80a27ac667b84e994f0f220fcbff08b554c0791818e35d527412613d",
+      "linhas_longas": 10482,
+      "coletado_em": "2026-12-06 20:53:13"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Outubro_2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Outubro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "2712d2f13e45ff59525fde90de695673851b9593090f8a94a31bebdf8bdded73",
+      "linhas_longas": 10618,
+      "coletado_em": "2026-12-06 20:56:06"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy_of_F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maro_2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "copy_of_F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "a8ae491e6a11e0506e84313258c330cc98e6578840f11e96fe76ecd65debc7e4",
+      "linhas_longas": 10541,
+      "coletado_em": "2026-12-06 20:56:51"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/arquivos-renavam-2025/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Novembro_2025.xlsx/@@download/file": {
+      "competencia": "2025-11",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Novembro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "6ecd3e7e6c377aa552227e7fcf811a54b376b576e4946e2c56788f220f13e88a",
+      "linhas_longas": 10584,
+      "coletado_em": "2026-12-06 20:55:58"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Dezembro_2025.xlsx/@@download/file": {
+      "competencia": "2025-12",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Dezembro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "122b35b2818b673580f53df71e1eccc0341de5b8b0503f6e83f15856b1b589e3",
+      "linhas_longas": 10614,
+      "coletado_em": "2026-12-06 20:56:25"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy_of_F_Frota_por_UF_Municipio_ANO_FAB_MOD_Fevereiro_2025.xlsx/@@download/file": {
+      "competencia": "2025-02",
+      "arquivo": "copy_of_F_Frota_por_UF_Municipio_ANO_FAB_MOD_Fevereiro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "5411b31fc44302817785704a2b628860ffb1e8b93106dfc0b2460ca5caeb9076",
+      "linhas_longas": 10535,
+      "coletado_em": "2026-12-06 20:53:02"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Abril_2025.xlsx/@@download/file": {
+      "competencia": "2025-04",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Abril_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "9ecf6f514fe1765b822ed6ec11053874919b630240d432b0ee3b73d5b4f02eee",
+      "linhas_longas": 10581,
+      "coletado_em": "2026-12-06 20:53:50"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy_of_F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maio_2025.xlsx/@@download/file": {
+      "competencia": "2025-05",
+      "arquivo": "copy_of_F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maio_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "a1826c5dcf9b0ae2d13ff0cd32f3d1efb2efa1862e7a72551abf1d702e7f74e4",
+      "linhas_longas": 10568,
+      "coletado_em": "2026-12-06 20:54:04"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Junho_2025.xlsx/@@download/file": {
+      "competencia": "2025-06",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Junho_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "eddc923aa87d41e2000dce71b56a84cda0e28e7885872ecc7f3fb4149b20aac0",
+      "linhas_longas": 10579,
+      "coletado_em": "2026-12-06 20:54:31"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Julho_2025.xlsx/@@download/file": {
+      "competencia": "2025-07",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Julho_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "948195be8d073206bc74e8fb53d8feeb31929b20471b47d2acd79cc039ba68af",
+      "linhas_longas": 10614,
+      "coletado_em": "2026-12-06 20:55:03"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/arquivos-renavam-2025/f_frota_por_uf_municipio_ano_fab_mod_agosto_2025-1.xlsx/@@download/file": {
+      "competencia": "2025-08",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_agosto_2025-1.xlsx",
+      "formato": "xlsx",
+      "sha256": "80031514d854ede55d09bd6d90fef808505d724acd7a4eadc1a01925a2e020f3",
+      "linhas_longas": 10585,
+      "coletado_em": "2026-12-06 20:55:25"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_setembro_2025.xlsx/@@download/file": {
+      "competencia": "2025-09",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_setembro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "006676ae4de44f24aae5fd0ba59d5f883a1f98cd5df8e53eae1593d802a624bb",
+      "linhas_longas": 10600,
+      "coletado_em": "2026-12-06 20:55:19"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/f_frota_por_uf_municipio_ano_fab_mod_janeiro_2026.xlsx/@@download/file": {
+      "competencia": "2026-01",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_janeiro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "cca498540c6062d3336da44955677851e72ac6ed3c5943c4ca703c5cc5e5c5e9",
+      "linhas_longas": 10662,
+      "coletado_em": "2026-12-06 20:56:39"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/f_frota_por_uf_municipio_ano_fab_mod_outubro_2026.xlsx/@@download/file": {
+      "competencia": "2026-10",
+      "arquivo": "f_frota_por_uf_municipio_ano_fab_mod_outubro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "ce1ce2ba24b220c47b686ac5bf8e7ac23b38df6dc183d2029fdb38d071baa349",
+      "linhas_longas": 10771,
+      "coletado_em": "2026-12-06 20:59:15"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Fevereiro_2026.xlsx/@@download/file": {
+      "competencia": "2026-02",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Fevereiro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "db2face366b247cba4eace386110480fbb4066820ff1cd4f048039836bf88051",
+      "linhas_longas": 10698,
+      "coletado_em": "2026-12-06 20:57:14"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Abril_2026.xlsx/@@download/file": {
+      "competencia": "2026-04",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Abril_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "e0dc45bda6dde536dfa05ee89b8c783034d150e4dd7c8f1aed87a4cfabb1d880",
+      "linhas_longas": 10778,
+      "coletado_em": "2026-12-06 20:57:54"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maio_2026.xlsx/@@download/file": {
+      "competencia": "2026-05",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maio_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "e39d4a670d22efd94ef5a417bcf5be7d2eccb0c732b5db9830fdc7dbe426ab7b",
+      "linhas_longas": 10769,
+      "coletado_em": "2026-12-06 20:57:48"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Junho_2026.xlsx/@@download/file": {
+      "competencia": "2026-06",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Junho_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "225057b1cb9a2c5af00fa8c07f065ac0d2c8eb4026cea450bf069f0c94f80733",
+      "linhas_longas": 10777,
+      "coletado_em": "2026-12-06 20:57:59"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Julho_2026.xlsx/@@download/file": {
+      "competencia": "2026-07",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Julho_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "08accfca47cd2b865431df3e7b97a2d0d8679214db991d5e5fe872dfaa4f46ee",
+      "linhas_longas": 10825,
+      "coletado_em": "2026-12-06 20:58:28"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Agosto_2026.xlsx/@@download/file": {
+      "competencia": "2026-08",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Agosto_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "40f5cc6e551ed25cbc8a82395b87be8a0f7ea73f466156e7e8000d1d0ec1f902",
+      "linhas_longas": 10790,
+      "coletado_em": "2026-12-06 20:58:52"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maro_2026.xlsx/@@download/file": {
+      "competencia": "2026-08",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Maro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "eb784b6e94f53a4a3176c353fecfb261eca68d22560941e1a3228e38deea0632",
+      "linhas_longas": 10732,
+      "coletado_em": "2026-12-06 20:59:43"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/F_Frota_por_UF_Municipio_ANO_FAB_MOD_Setembro_2026.xlsx/@@download/file": {
+      "competencia": "2026-09",
+      "arquivo": "F_Frota_por_UF_Municipio_ANO_FAB_MOD_Setembro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "fb589a13ecb92d5e0d3f05ca1037e9bd44a1c1a806bf02be67ad598be1a95e5f",
+      "linhas_longas": 10800,
+      "coletado_em": "2026-12-06 20:59:11"
+    }
+  },
+  "bloco": "ano_fabricacao",
+  "titulo": "Frota por UF, Município e Ano de Fabricação",
+  "ultimo_mes_competencia": "2026-10"
+}

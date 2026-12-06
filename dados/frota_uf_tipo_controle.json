@@ -1,0 +1,671 @@
+{
+  "arquivos": {
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/janeiro/frota_reg_uf-tipo_modelo_janeiro_2020.xls/@@download/file": {
+      "competencia": "2020-01",
+      "arquivo": "frota_reg_uf-tipo_modelo_janeiro_2020.xls",
+      "formato": "xls",
+      "sha256": "b714f068e20b7a330cf1c6b77f69ff09aad03c6cde9c43a295d8efd1b663acef",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:15:42"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/outubro/frota_reg_uf-tipo_modelo_outubro_2020-1.xls/@@download/file": {
+      "competencia": "2020-10",
+      "arquivo": "frota_reg_uf-tipo_modelo_outubro_2020-1.xls",
+      "formato": "xls",
+      "sha256": "7189027f6c3ba9737f33770ae1da51d27d4b472ad278af32ea708c46db7d124a",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:19:46"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/novembro/frota_reg_uf-tipo_modelo_novembro_2020.xls/@@download/file": {
+      "competencia": "2020-11",
+      "arquivo": "frota_reg_uf-tipo_modelo_novembro_2020.xls",
+      "formato": "xls",
+      "sha256": "02a683c7cf0902a4d8dd301f7be6f6fca3e0a45cfe78566372fc27db4fb599a7",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:20:55"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/dezembro/frota-reg-uf-tipo-modelo-06-dezembro2020.xls/@@download/file": {
+      "competencia": "2020-12",
+      "arquivo": "frota-reg-uf-tipo-modelo-06-dezembro2020.xls",
+      "formato": "xls",
+      "sha256": "d2deb02655af07cd3bf54a71f5e79388c2a5da2c35a2e953ad5377e42acfdcff",
+      "linhas_longas": 712,
+      "coletado_em": "2026-12-06 20:22:23"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/fevereiro/frota_reg_uf-tipo_modelo_fevereiro_2020.xls/@@download/file": {
+      "competencia": "2020-02",
+      "arquivo": "frota_reg_uf-tipo_modelo_fevereiro_2020.xls",
+      "formato": "xls",
+      "sha256": "e70ab794f97dff570b460883045066ae16900816335e4c3c86012e5552cf0185",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:15:28"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/marco/frota_reg_uf-tipo_modelo_marco_2020.xls/@@download/file": {
+      "competencia": "2020-03",
+      "arquivo": "frota_reg_uf-tipo_modelo_marco_2020.xls",
+      "formato": "xls",
+      "sha256": "baa55420f5863089f33070cbfb393162099f651d7c5ed3ad3d9b909f69f6384c",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:14:59"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/abril/frota_reg_uf-tipo_modelo_abril_2020.xls/@@download/file": {
+      "competencia": "2020-04",
+      "arquivo": "frota_reg_uf-tipo_modelo_abril_2020.xls",
+      "formato": "xls",
+      "sha256": "c34b4699ddfff666895e3224913bd4a7828ffd625cb497fb6b68ffc6909eaedb",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:15:57"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/maio/frota_reg_uf-tipo_modelo_maio_2020.xls/@@download/file": {
+      "competencia": "2020-05",
+      "arquivo": "frota_reg_uf-tipo_modelo_maio_2020.xls",
+      "formato": "xls",
+      "sha256": "212e7001fda99f98c023bf5f4595b81234e273798529177f7d1fd361be72e3c9",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:15:10"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/junho/frota_reg_uf-tipo_modelo_junho_2020.xls/@@download/file": {
+      "competencia": "2020-06",
+      "arquivo": "frota_reg_uf-tipo_modelo_junho_2020.xls",
+      "formato": "xls",
+      "sha256": "35c99b6b57854419c216c5261a49fd286157963d4ec53ee9d528503f0c668a9f",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:15:25"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/julho/frota_reg_uf-tipo_modelo_julho_2020.xls/@@download/file": {
+      "competencia": "2020-07",
+      "arquivo": "frota_reg_uf-tipo_modelo_julho_2020.xls",
+      "formato": "xls",
+      "sha256": "94024841a890f412674bd6ba57f2ec7c69fcf06add1359c5c5bc1b98d52102c2",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:16:27"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/agosto/frota_reg_uf-tipo_modelo_agosto_2020.xls/@@download/file": {
+      "competencia": "2020-08",
+      "arquivo": "frota_reg_uf-tipo_modelo_agosto_2020.xls",
+      "formato": "xls",
+      "sha256": "0f11dd320f239bc9b7e89d790b48a5e3e59faf93b7f5926f11853817d7c9daf4",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:16:25"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/setembro/frota_reg_uf-tipo_modelo_setembro_2020.xls/@@download/file": {
+      "competencia": "2020-09",
+      "arquivo": "frota_reg_uf-tipo_modelo_setembro_2020.xls",
+      "formato": "xls",
+      "sha256": "5203dcf928904ae67f6c413ca47a2d26389c65ab21e621e4632520bcda5e6cfa",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:18:05"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/janeiro/frota_reg_uf_tipo_modelo_janeiro_2021.xlsx/@@download/file": {
+      "competencia": "2021-01",
+      "arquivo": "frota_reg_uf_tipo_modelo_janeiro_2021.xlsx",
+      "formato": "xlsx",
+      "sha256": "593106c7960daf33f6a28619130ca8a23f4c92bdb656157786efd36ff9a6416a",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:22:34"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/outubro/frota-reg-uf-tipo-modelo-outubro-2021.xls/@@download/file": {
+      "competencia": "2021-10",
+      "arquivo": "frota-reg-uf-tipo-modelo-outubro-2021.xls",
+      "formato": "xls",
+      "sha256": "067acaa9718597541a9c80d1aacce8d54074aaf687f4cbdbef9352e57825b328",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:31:36"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/novembro/frota-reg-uf-tipo-modelo-06-novembro-2021.xls/@@download/file": {
+      "competencia": "2021-11",
+      "arquivo": "frota-reg-uf-tipo-modelo-06-novembro-2021.xls",
+      "formato": "xls",
+      "sha256": "f9ca179931313731a3009f17e14660c2c735847e70991978f219a9979c6fa314",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:32:05"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/dezembro/frota-reg-uf-tipo-modelo-dezembro-2021.xls/@@download/file": {
+      "competencia": "2021-12",
+      "arquivo": "frota-reg-uf-tipo-modelo-dezembro-2021.xls",
+      "formato": "xls",
+      "sha256": "851d8b3b63ea286e0cbaf797c10228a526c1267cacff58c7cea07ecf78b424e2",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:32:05"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/fevereiro/frota-reg-uf-tipo-modelo-06-fevereiro-2021.xls/@@download/file": {
+      "competencia": "2021-02",
+      "arquivo": "frota-reg-uf-tipo-modelo-06-fevereiro-2021.xls",
+      "formato": "xls",
+      "sha256": "c80c2463ff08c2ce29ba35b8aca881bdd101e7c34edc930eabb4d16c33cd90be",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:22:33"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/marco/frota-reg-uf-tipo-marco-2021.xls/@@download/file": {
+      "competencia": "2021-03",
+      "arquivo": "frota-reg-uf-tipo-marco-2021.xls",
+      "formato": "xls",
+      "sha256": "bc83dcfc8d5e90b36ee22821aba5a9d618b462b44e3528a11974de42e0018842",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:23:29"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/abril/frota_reg_uf-tipo_modelo_abril_2021.xls/@@download/file": {
+      "competencia": "2021-04",
+      "arquivo": "frota_reg_uf-tipo_modelo_abril_2021.xls",
+      "formato": "xls",
+      "sha256": "b03995d8eb46bfe2906cc4e4f70ea353b6a7e1183e104d51715eabec1c00e629",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:25:52"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/maio/frota-reg-uf-tipo-modelo-o6-maio-2021.xls/@@download/file": {
+      "competencia": "2021-05",
+      "arquivo": "frota-reg-uf-tipo-modelo-o6-maio-2021.xls",
+      "formato": "xls",
+      "sha256": "dc4307e71cd13dbe2fee72ae62ff9de05dc7d8ad3323de033fa559a1552b8154",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:26:43"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/junho/frota_reg_uf-tipo_modelo_junho_2021.xls/@@download/file": {
+      "competencia": "2021-06",
+      "arquivo": "frota_reg_uf-tipo_modelo_junho_2021.xls",
+      "formato": "xls",
+      "sha256": "7ab5e80c5f4ac0e1753324891fca4c4ef86e604f26ce5885d039e1ba2b92f451",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:26:49"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/julho/frota_reg_uf-tipo_modelo_julho_2021.xls/@@download/file": {
+      "competencia": "2021-07",
+      "arquivo": "frota_reg_uf-tipo_modelo_julho_2021.xls",
+      "formato": "xls",
+      "sha256": "fe27a6b9c4e3f6592cb8c0b44ae4b1b84464ac6102b1cf8b29cc52ea7865bbab",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:27:22"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/agosto/Frota_Reg_UF-Tipo_Modelo_Agosto_2021.xlsfrota-reg-uf-tipo-modelo-o6-agosto-2021.xls/@@download/file": {
+      "competencia": "2021-08",
+      "arquivo": "Frota_Reg_UF-Tipo_Modelo_Agosto_2021.xlsfrota-reg-uf-tipo-modelo-o6-agosto-2021.xls",
+      "formato": "xls",
+      "sha256": "8767c9dde31e2dcee7d9d1fa611d091ee6d332e1587f420fce83cebd0a0cd4c6",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:29:25"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/setembro/frota-reg-uf-tipo-modelo-setembro-2021.xls/@@download/file": {
+      "competencia": "2021-09",
+      "arquivo": "frota-reg-uf-tipo-modelo-setembro-2021.xls",
+      "formato": "xls",
+      "sha256": "75dbc5432439230f9a1c0c634e865b1866afb7493e5833c63c1991cdc9cdf901",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:29:56"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/janeiro/frota_reg_uf-tipo_modelo_janeiro_2022.xlsx/@@download/file": {
+      "competencia": "2022-01",
+      "arquivo": "frota_reg_uf-tipo_modelo_janeiro_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "ef4c2d593570cfff439a643c3ae642561163cfabaa08b8d44b81bb9b152a2dbe",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:33:24"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/outubro/frota_reg_uf-tipo_modelo_outubro_2022.xls/@@download/file": {
+      "competencia": "2022-10",
+      "arquivo": "frota_reg_uf-tipo_modelo_outubro_2022.xls",
+      "formato": "xls",
+      "sha256": "fac8189f238dbed038dc382634c0047ed26f36cefe42a6d0419d0fc6031ddb2a",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:42:24"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/novembro/frota_reg_uf-tipo_modelo_novembro_2022.xls/@@download/file": {
+      "competencia": "2022-11",
+      "arquivo": "frota_reg_uf-tipo_modelo_novembro_2022.xls",
+      "formato": "xls",
+      "sha256": "618bd0e2287e31b66804fa4fb4ab18a104e6523a72807ab8f99ffbc655a0149d",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:43:11"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/dezembro/frota_reg_uf-tipo_modelo_dezembro_2022.xls/@@download/file": {
+      "competencia": "2022-12",
+      "arquivo": "frota_reg_uf-tipo_modelo_dezembro_2022.xls",
+      "formato": "xls",
+      "sha256": "157e98a273df54c608009dca9d2dd0a9621a13e5209d4a11e9feba7d4653d753",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:43:42"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/fevereiro/frota_reg_uf-tipo_modelo_fevereiro_2022.xls/@@download/file": {
+      "competencia": "2022-02",
+      "arquivo": "frota_reg_uf-tipo_modelo_fevereiro_2022.xls",
+      "formato": "xls",
+      "sha256": "6492c2405a1b3b35819149bbf991c3811b3f105039d79042dd5cc84795e0366f",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:34:39"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/marco/frota_reg_uf-tipo_modelo_marco_2022.xls/@@download/file": {
+      "competencia": "2022-03",
+      "arquivo": "frota_reg_uf-tipo_modelo_marco_2022.xls",
+      "formato": "xls",
+      "sha256": "9f9c25d2218d619e267acbd9d6a2e99231f1f57c59f6683c02824256e6e9150c",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:34:52"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/abril/frota_reg_uf-tipo_modelo_abril_2022.xls/@@download/file": {
+      "competencia": "2022-04",
+      "arquivo": "frota_reg_uf-tipo_modelo_abril_2022.xls",
+      "formato": "xls",
+      "sha256": "eec637f227cdf726756774470f648685d1c0361d802f7a6a6c1c864ef6e5d872",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:36:34"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/maio/frota_reg_uf-tipo_modelo_maio_2022.xls/@@download/file": {
+      "competencia": "2022-05",
+      "arquivo": "frota_reg_uf-tipo_modelo_maio_2022.xls",
+      "formato": "xls",
+      "sha256": "3b94a7b46ae0e4075712cc3565d8d5be4278ce909d06b2c861798d32ec15cbfd",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:37:00"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/junho/frota_reg_uf-tipo_modelo_junho_2022.xls/@@download/file": {
+      "competencia": "2022-06",
+      "arquivo": "frota_reg_uf-tipo_modelo_junho_2022.xls",
+      "formato": "xls",
+      "sha256": "582ad2eea7c2041c534b88cdc8d4fb2381d8080db903a25c7c160809ef489361",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:37:53"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/julho/Frota_Reg_UFTipo_Modelo_Julho_2022.xlsx/@@download/file": {
+      "competencia": "2022-07",
+      "arquivo": "Frota_Reg_UFTipo_Modelo_Julho_2022.xlsx",
+      "formato": "xlsx",
+      "sha256": "3608c659cd6fcbd767fd9210d9e5ffb34e1eb6a8d4720bff26bd465697efbabd",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:38:43"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/agosto/frota_reg_uf-tipo_modelo_agosto_2022.xls/@@download/file": {
+      "competencia": "2022-08",
+      "arquivo": "frota_reg_uf-tipo_modelo_agosto_2022.xls",
+      "formato": "xls",
+      "sha256": "1413439c77139edec90b0dad694fcb8b66736a6de09f1393804773b13ff92d8d",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:39:24"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/setembro/frota_reg_uf-tipo_modelo_setembro_2022.xls/@@download/file": {
+      "competencia": "2022-09",
+      "arquivo": "frota_reg_uf-tipo_modelo_setembro_2022.xls",
+      "formato": "xls",
+      "sha256": "a4fdd5d98aa8243fe6876928bb8f58edfae9612f29afc737144946f80180cd80",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:42:28"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/janeiro/frota_reg_uf-tipo_modelo_janeiro_2023.xls/@@download/file": {
+      "competencia": "2023-01",
+      "arquivo": "frota_reg_uf-tipo_modelo_janeiro_2023.xls",
+      "formato": "xls",
+      "sha256": "8ab7194bcfd87488a1bc8a67fb958fc467fb7c422b55c0e05f7381c3ae1b9eb1",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:44:27"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/Outubro/frota_reg_uf-tipo_modelo_outubro_2023.xls/@@download/file": {
+      "competencia": "2023-10",
+      "arquivo": "frota_reg_uf-tipo_modelo_outubro_2023.xls",
+      "formato": "xls",
+      "sha256": "872c6cde47334e88614242725cd01d4c22c6df73eea9b0fc28e1a58a0e70b6d0",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:48:15"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/Novembro/frota_reg_uf-tipo_modelo_novembro_2023.xls/@@download/file": {
+      "competencia": "2023-11",
+      "arquivo": "frota_reg_uf-tipo_modelo_novembro_2023.xls",
+      "formato": "xls",
+      "sha256": "b7fca00fdcad13e6ea6ebd821b7501f50f863c1cfcf57a974af84551a876ff2e",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:48:19"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/fevereiro/frota_reg_uf-tipo_modelo_fevereiro_2023.xls/@@download/file": {
+      "competencia": "2023-02",
+      "arquivo": "frota_reg_uf-tipo_modelo_fevereiro_2023.xls",
+      "formato": "xls",
+      "sha256": "927b8b71e352bb8f3f860bb4d5e2a03692af3c2c87068b74ce71af602a450eb8",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:44:31"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/marco/frota_reg_uf-tipo_modelo_marco_2023.xls/@@download/file": {
+      "competencia": "2023-03",
+      "arquivo": "frota_reg_uf-tipo_modelo_marco_2023.xls",
+      "formato": "xls",
+      "sha256": "55bf86b9ec46c36f9090827a64b5dc21037472c0f2604b0feaf8ea7b94c45ef2",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:44:35"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/abril/frota_reg_uf-tipo_modelo_abril_2023.xls/@@download/file": {
+      "competencia": "2023-04",
+      "arquivo": "frota_reg_uf-tipo_modelo_abril_2023.xls",
+      "formato": "xls",
+      "sha256": "068bb30dee89ee1ac8b9919f920556ee31c332006b00499bff3f5c4e8a816bc5",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:45:45"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/maio/frota_reg_uf-tipo_modelo_maio_2023.xls/@@download/file": {
+      "competencia": "2023-05",
+      "arquivo": "frota_reg_uf-tipo_modelo_maio_2023.xls",
+      "formato": "xls",
+      "sha256": "47610d090b88ca0495ba36d8ecf6193830e2ecacff3169d81e81aa386704d45c",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:45:45"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/junho/frota_reg_uf-tipo_modelo_junho_2023.xls/@@download/file": {
+      "competencia": "2023-06",
+      "arquivo": "frota_reg_uf-tipo_modelo_junho_2023.xls",
+      "formato": "xls",
+      "sha256": "3c27f3cea092af8a459670bc0528171d9a3ca3326c99660b8c4f2ce893118e43",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:46:02"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/julho/frota_reg_uf-tipo_modelo_julho_2023.xls/@@download/file": {
+      "competencia": "2023-07",
+      "arquivo": "frota_reg_uf-tipo_modelo_julho_2023.xls",
+      "formato": "xls",
+      "sha256": "cb559a370df60010a7e5c9a4d3accef55fcc88b3d3c6c898a685f47120e899ff",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:46:57"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/agosto/frota_reg_uf-tipo_modelo_agosto_2023.xls/@@download/file": {
+      "competencia": "2023-08",
+      "arquivo": "frota_reg_uf-tipo_modelo_agosto_2023.xls",
+      "formato": "xls",
+      "sha256": "a27f33a13e52ef8f73ed4f10045a8b0ab805dd267fc04bec2e88fb141e8dc442",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:47:05"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2023/setembro/frota_reg_uf-tipo_modelo_setembro_2023.xls/@@download/file": {
+      "competencia": "2023-09",
+      "arquivo": "frota_reg_uf-tipo_modelo_setembro_2023.xls",
+      "formato": "xls",
+      "sha256": "9af65459d5e4e2cfb78b205bc0d11c9ead8ff2ee99ecd481c3768cc484365bb4",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:47:19"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeveiculoDezembro2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "FrotaporUFeTipodeveiculoDezembro2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "d2a7f8ca7fb118c74a0ce6a3dedc5c08669338c260ff8470c8df107dc13adaba",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:13"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy_of_FrotaporUFeTipodeVeiculoNovembro20242.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "copy_of_FrotaporUFeTipodeVeiculoNovembro20242.xlsx",
+      "formato": "xlsx",
+      "sha256": "1e99530b6ff941f0e5958529b6aecfd2dd103137dc12852510a03bda8e888ba1",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:14"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeVeiculoOutubro2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "FrotaporUFeTipodeVeiculoOutubro2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "955f41750292ab25673e8553f6ed74d37fe6a8f6f83caa9843c0f1a75fcd5036",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:15"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeVeculoSetembro2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "FrotaporUFeTipodeVeculoSetembro2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "80197fdf47d3c095132edc63aa791a2364012b22a669c8890018c28d7b5dc5ce",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:16"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeVeculoAgosto2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "FrotaporUFeTipodeVeculoAgosto2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "f51ed41f1d7b5a3c0108dbb4777d36c279dfdbde3241f88d9097b345811ea5be",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:17"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeVeculoJUL2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "FrotaporUFeTipodeVeculoJUL2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "95fc9191c49a59ef1e2b8c81c8bd76ff015c476256f154316e2d2b3c725863eb",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:18"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy_of_FrotaporUFeTipodeVeculoJUN2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "copy_of_FrotaporUFeTipodeVeculoJUN2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "f3bca878fb4bb4b334213166a095959e7a23943d4f3fc498c0111345c3cc6847",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:19"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeVeculoMAIO2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "FrotaporUFeTipodeVeculoMAIO2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "3eaeb74ebde5a813340005dfc82970e5acec463def562c92e83fbe40c8c63bab",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:19"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFTipoveiculoAbril20241.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "FrotaporUFTipoveiculoAbril20241.xlsx",
+      "formato": "xlsx",
+      "sha256": "273e063dbdbd80216efc09861e5dec3b1fd46591e39d8eb43c26b694e18ef56f",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:20"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFTipodeveiculoMaro2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "FrotaporUFTipodeveiculoMaro2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "95ba82b1b8876ec623427b07f6ce3f67f8f3d2385c2e8a959581c1b358ccc401",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:21"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeVeculoMAR2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "FrotaporUFeTipodeVeculoMAR2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "01bcf179a23a03c784320332032cd1c2fa4640aa7c47741a581dee8ca1ac310f",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:22"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy_of_FrotaporUFeTipodeVeculoFEV2024.xlsx/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "copy_of_FrotaporUFeTipodeVeculoFEV2024.xlsx",
+      "formato": "xlsx",
+      "sha256": "e2aa63c19067b8c33e7c61d4576efa15ee514b2f9d3b7b6eee47dfa11c382e7c",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:23"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy2_of_FrotaRegUFTipoModelo06Janeiro2024.xls/@@download/file": {
+      "competencia": "2024-12",
+      "arquivo": "copy2_of_FrotaRegUFTipoModelo06Janeiro2024.xls",
+      "formato": "xls",
+      "sha256": "ef3443f767d29c7896687de1634ae7c48af838ba5865425eeb282b61bc6eebf6",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:24"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/Frota_Reg_UFTipo_Modelo_Fevereiro_2024.xls/@@download/file": {
+      "competencia": "2024-02",
+      "arquivo": "Frota_Reg_UFTipo_Modelo_Fevereiro_2024.xls",
+      "formato": "xls",
+      "sha256": "7d552370e54f3762e09826e212251f869dc0e8995a6ad1bb0ad2775d1f3a675a",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:48:42"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/Frota_por_UF_Tipo_de_veiculo_Janeiro_2025.xlsx/@@download/file": {
+      "competencia": "2025-01",
+      "arquivo": "Frota_por_UF_Tipo_de_veiculo_Janeiro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "6b8e3850655463b92895dc21791ff0809139e3986d30346430e8706647d9e92c",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:11"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeveiculoOUTUBRO2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "FrotaporUFeTipodeveiculoOUTUBRO2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "b28b26e20b05d0047d48ed2d70b0e47f57f89a0d77f5c008552206ab5cd16177",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:54:55"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeveculoSETEMBRO2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "FrotaporUFeTipodeveculoSETEMBRO2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "7e14ab998fa4792f332d8edcac84aa067e0f61fb77cc3ee08218b07e1e3fda56",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:54:56"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeVeculoJulho2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "FrotaporUFeTipodeVeculoJulho2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "3d6e9f1c738a9b126f5f8f15cb7206c0d7d318380f861d2ab13b2bca9c4c7817",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:54:56"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeVeculoJunho2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "FrotaporUFeTipodeVeculoJunho2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "9dd062a1857ac391ab5bb1ff3f16296329f113b24f70439f619ec29f2122e24e",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:54:57"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeVeculoMaio2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "FrotaporUFeTipodeVeculoMaio2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "1037a7336de2d686da75154e44476ad7817895d6fc72b0129183f7c5f315317a",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:54:58"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/FrotaporUFeTipodeVeculoABRIL2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "FrotaporUFeTipodeVeculoABRIL2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "12e97356c29eaba48cc942b2a789bd7a0822b993672ff3707933139b481b28c8",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:54:58"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/copy2_of_Frota_por_UF_Tipo_de_veiculo_Maro_2025.xlsx/@@download/file": {
+      "competencia": "2025-10",
+      "arquivo": "copy2_of_Frota_por_UF_Tipo_de_veiculo_Maro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "88f11bb1bdfb6b2151b92cfabdda2ee4b9ee6bb5a73f3672f049453a197c61fa",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:54:59"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/arquivos-renavam-2025/FrotaporUFeTipodeveiculoNOVEMBRO2025.xlsx/@@download/file": {
+      "competencia": "2025-11",
+      "arquivo": "FrotaporUFeTipodeveiculoNOVEMBRO2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "8086e0e51af5ba3a350c3abe482d09e55736a52f8c19e92271b6180bd06b422a",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:55:14"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/arquivos-renavam-2025/FrotaporUFeTipodeveiculoDEZEMBRO2025.xlsx/@@download/file": {
+      "competencia": "2025-12",
+      "arquivo": "FrotaporUFeTipodeveiculoDEZEMBRO2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "99c00388db18c863a0381f4674587007048435cda3fae1791e28e3141bee5f8f",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:55:29"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/Frota_por_UF_Tipo_de_veiculo_Fevereiro_2025.xlsx/@@download/file": {
+      "competencia": "2025-02",
+      "arquivo": "Frota_por_UF_Tipo_de_veiculo_Fevereiro_2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "2357b187ed16d92dab2be961a88516a29225ce53187d2aaff13ef36b2007dd5f",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:52:12"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/arquivos-renavam-2025/frota-por-uf-e-tipo-de-veiculo-agosto-2025.xlsx/@@download/file": {
+      "competencia": "2025-08",
+      "arquivo": "frota-por-uf-e-tipo-de-veiculo-agosto-2025.xlsx",
+      "formato": "xlsx",
+      "sha256": "b93ba3d3a18224c75bc0016038828dc232e542ea24dc5916d3911ba6e1bea660",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:54:19"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/frota-por-uf-e-tipo-de-veiculo-janeiro-2026.xlsx/@@download/file": {
+      "competencia": "2026-01",
+      "arquivo": "frota-por-uf-e-tipo-de-veiculo-janeiro-2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "0a35ab1b68638a605fd9a6278fdeffd8272667a30e5939bdc542e15fe8819acb",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:55:43"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/frota_por_uf_e_tipo_de_veiculo_outubro_2026.xlsx/@@download/file": {
+      "competencia": "2026-10",
+      "arquivo": "frota_por_uf_e_tipo_de_veiculo_outubro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "888152f3e880fafb7ae330037ac200ebf84cb25f76c0ad9337802cd1e40763ef",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:58:20"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/Frota_por_uf_e_tipo_de_veiculo_Abril_2026.xlsx/@@download/file": {
+      "competencia": "2026-04",
+      "arquivo": "Frota_por_uf_e_tipo_de_veiculo_Abril_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "ba94a026e7e7b6633494a7f691500bb28b1fb3644b85b0ee54054ce173e30c12",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:57:00"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/Frota_por_uf_e_tipo_de_veiculo_Maio_2026.xlsx/@@download/file": {
+      "competencia": "2026-05",
+      "arquivo": "Frota_por_uf_e_tipo_de_veiculo_Maio_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "976c18f3ea0e3766dd329d5d53a8c6065815e88c9fa24e1a0908f317f41a0560",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:56:58"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/Frota_por_uf_e_tipo_de_veiculo_Junho_2026.xlsx/@@download/file": {
+      "competencia": "2026-06",
+      "arquivo": "Frota_por_uf_e_tipo_de_veiculo_Junho_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "03fbb187f1b5e3eb3d4a0ba1156b59fdc9b7df22641df189cfd27535c845355e",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:57:14"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/Frota_por_uf_e_tipo_de_veiculo_Julho_2026.xlsx/@@download/file": {
+      "competencia": "2026-07",
+      "arquivo": "Frota_por_uf_e_tipo_de_veiculo_Julho_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "4f728c1067c0845dbc01fcbb0aaecd158bbda081a6a9ea98cce5556c1d2f7eb0",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:57:40"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/Frota_por_uf_e_tipo_de_veiculo_Agosto_2026.xlsx/@@download/file": {
+      "competencia": "2026-08",
+      "arquivo": "Frota_por_uf_e_tipo_de_veiculo_Agosto_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "3c3379206901f85c6b18bbff1266a5359ddf22f11471add4a0de9db24a93594e",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:57:48"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/Frota_por_uf_e_tipo_de_veiculo_Maro_2026.xlsx/@@download/file": {
+      "competencia": "2026-08",
+      "arquivo": "Frota_por_uf_e_tipo_de_veiculo_Maro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "ff86cbe06c9ec929039a955ed0f680b8cdd9cde707d195f08bfc245eb2bbc682",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:57:49"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/frotaporufetipodeveiculofevereiro2026.xlsx/@@download/file": {
+      "competencia": "2026-08",
+      "arquivo": "frotaporufetipodeveiculofevereiro2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "69ddf7251b86e614602011304d2d18268756da729ea09deb04d5a89a49eba61a",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:57:50"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/frota-de-veiculos-2026-2/Frota_por_uf_e_tipo_de_veiculo_Setembro_2026.xlsx/@@download/file": {
+      "competencia": "2026-09",
+      "arquivo": "Frota_por_uf_e_tipo_de_veiculo_Setembro_2026.xlsx",
+      "formato": "xlsx",
+      "sha256": "f6adb8f89021868b4c0cade80057d604765f45c52779a4f003c8794319b27672",
+      "linhas_longas": 769,
+      "coletado_em": "2026-12-06 20:58:12"
+    }
+  },
+  "bloco": "uf_tipo",
+  "titulo": "Frota por UF e Tipo de Veículo",
+  "ultimo_mes_competencia": "2026-10"
+}

@@ -1,0 +1,223 @@
+{
+  "arquivos": {
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/outubro/i_frota_por_uf_municipio_marca_e_modelo_ano_outubro_2020.zip/@@download/file": {
+      "competencia": "2020-10",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_outubro_2020.zip",
+      "formato": "zip",
+      "sha256": "7bfe81e11dc061522241b490c6950a44d4abe79b33b4171b75343ee1fe0ec815",
+      "linhas_longas": 385223,
+      "coletado_em": "2026-12-06 20:24:07"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/novembro/i_frota_por_uf_municipio_marca_e_modelo_ano_novembro_2020.zip/@@download/file": {
+      "competencia": "2020-11",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_novembro_2020.zip",
+      "formato": "zip",
+      "sha256": "181d7456d0c3189907bad2126042d2a8f1ce2cf773833618f2a22b8a6d14a72b",
+      "linhas_longas": 387281,
+      "coletado_em": "2026-12-06 20:25:21"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/dezembro/i_frota_por_uf_municipio_marca_e_modelo_ano_dezembro_2020.zip/@@download/file": {
+      "competencia": "2020-12",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_dezembro_2020.zip",
+      "formato": "zip",
+      "sha256": "e0fe344f7b15af503083068d9acfafdd6a25fbbd50a809d8900e4b2662344058",
+      "linhas_longas": 389593,
+      "coletado_em": "2026-12-06 20:26:05"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/junho/i_frota_por_uf_municipio_marca_e_modelo_ano_junho_2020.zip/@@download/file": {
+      "competencia": "2020-06",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_junho_2020.zip",
+      "formato": "zip",
+      "sha256": "9237fa62d19d2a9fc32395051c148be23f6a7cf262437a28d0a1036ba6103c64",
+      "linhas_longas": 378324,
+      "coletado_em": "2026-12-06 20:19:18"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/julho/i_frota_por_uf_municipio_marca_e_modelo_ano_julho_2020.zip/@@download/file": {
+      "competencia": "2020-07",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_julho_2020.zip",
+      "formato": "zip",
+      "sha256": "94aad8f0b9b4e11e1969a077869a21b1ca95cbb90675cc22d2ffe5f4c0badf8c",
+      "linhas_longas": 380142,
+      "coletado_em": "2026-12-06 20:20:29"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/agosto/i_frota_por_uf_municipio_marca_e_modelo_ano_agosto_2020.zip/@@download/file": {
+      "competencia": "2020-08",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_agosto_2020.zip",
+      "formato": "zip",
+      "sha256": "b90755e598fd35093a829dc81cb8bf90df4688c8568a8f7780b5e09a74176934",
+      "linhas_longas": 381750,
+      "coletado_em": "2026-12-06 20:20:35"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2020/setembro/i_frota_por_uf_municipio_marca_e_modelo_ano_setembro_2020.zip/@@download/file": {
+      "competencia": "2020-09",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_setembro_2020.zip",
+      "formato": "zip",
+      "sha256": "e8c328402ec331d4b69bab2d84cc327d790603a7367b54bb9ebaae23cf5aba38",
+      "linhas_longas": 383363,
+      "coletado_em": "2026-12-06 20:21:56"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/janeiro/i_frota_por_uf_municipio_marca_e_modelo_ano_janeiro_2021.zip/@@download/file": {
+      "competencia": "2021-01",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_janeiro_2021.zip",
+      "formato": "zip",
+      "sha256": "cc2751d4bed43059eb23fc85763e465667a194bc3c9ac2ccf84d929c3e755ef5",
+      "linhas_longas": 390170,
+      "coletado_em": "2026-12-06 20:26:20"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/outubro/i_frota_por_uf_municipio_marca_e_modelo_ano_outubro_2021.zip/@@download/file": {
+      "competencia": "2021-10",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_outubro_2021.zip",
+      "formato": "zip",
+      "sha256": "354fe264aea2705f79f15afba7037c6bcd1be89e346058be914a013b5e93f6bc",
+      "linhas_longas": 404905,
+      "coletado_em": "2026-12-06 20:35:15"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/novembro/i_frota_por_uf_municipio_marca_e_modelo_ano_novembro_2021.zip/@@download/file": {
+      "competencia": "2021-11",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_novembro_2021.zip",
+      "formato": "zip",
+      "sha256": "e750cf720e4450a7c412b0c9f8cfa773a2d762d11d0a97a2856bfbd836428a07",
+      "linhas_longas": 402952,
+      "coletado_em": "2026-12-06 20:37:16"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/fevereiro/i_frota_por_uf_municipio_marca_e_modelo_ano_fevereiro_2021.zip/@@download/file": {
+      "competencia": "2021-02",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_fevereiro_2021.zip",
+      "formato": "zip",
+      "sha256": "db0b488b3ba24b397655f918eadac93d8823f67aba4df53ada8a0792f749728d",
+      "linhas_longas": 392378,
+      "coletado_em": "2026-12-06 20:26:14"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/marco/i_frota_por_uf_municipio_marca_e_modelo_ano_marco_2021.zip/@@download/file": {
+      "competencia": "2021-03",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_marco_2021.zip",
+      "formato": "zip",
+      "sha256": "ae12b5256799e508bdd647c993a96bf3c761b1dc2db77bf3c5c12e65cd7fbf7b",
+      "linhas_longas": 394580,
+      "coletado_em": "2026-12-06 20:27:14"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/abril/i_frota_por_uf_municipio_marca_e_modelo_ano_abril_2021.zip/@@download/file": {
+      "competencia": "2021-04",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_abril_2021.zip",
+      "formato": "zip",
+      "sha256": "b9748f89d6d94006b506e0d24a89d9d6e688234aee318f68524010769d660cb9",
+      "linhas_longas": 396057,
+      "coletado_em": "2026-12-06 20:30:11"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/maio/i_frota_por_uf_municipio_marca_e_modelo_ano_maio_2021.zip/@@download/file": {
+      "competencia": "2021-05",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_maio_2021.zip",
+      "formato": "zip",
+      "sha256": "0717902a6b9970326af107592f7869ce1068dfd4f47f6a947469052606aaaae4",
+      "linhas_longas": 397655,
+      "coletado_em": "2026-12-06 20:31:18"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/junho/i_frota_por_uf_municipio_marca_e_modelo_ano_junho_2021.zip/@@download/file": {
+      "competencia": "2021-06",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_junho_2021.zip",
+      "formato": "zip",
+      "sha256": "52555da8e8f64ca8e643322e2115f89e3a1e9299eefbcda57a97a5c5882c12cc",
+      "linhas_longas": 399172,
+      "coletado_em": "2026-12-06 20:31:07"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/julho/i_frota_por_uf_municipio_marca_e_modelo_ano_julho_2021.zip/@@download/file": {
+      "competencia": "2021-07",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_julho_2021.zip",
+      "formato": "zip",
+      "sha256": "61d776b9adbe9fa904e72895984a5d9e4287c3dd6acaa16a09b8996420462a61",
+      "linhas_longas": 400616,
+      "coletado_em": "2026-12-06 20:31:26"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/agosto/i_frota_por_uf_municipio_marca_e_modelo_ano_agosto_2021.zip/@@download/file": {
+      "competencia": "2021-08",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_agosto_2021.zip",
+      "formato": "zip",
+      "sha256": "c03493098e286f81da10c9ca98350ba45f084e49464289f3c39fa2943a723505",
+      "linhas_longas": 402015,
+      "coletado_em": "2026-12-06 20:32:54"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2021/setembro/i_frota_por_uf_municipio_marca_e_modelo_ano_setembro_2021.zip/@@download/file": {
+      "competencia": "2021-09",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_setembro_2021.zip",
+      "formato": "zip",
+      "sha256": "989b9a76ef483b39c33ada2c2086622f45ac448a67d5da2f9e368f643e004d79",
+      "linhas_longas": 403522,
+      "coletado_em": "2026-12-06 20:34:26"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/janeiro/i_frota_por_uf_municipio_marca_e_modelo_ano_janeiro_2022.zip/@@download/file": {
+      "competencia": "2022-01",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_janeiro_2022.zip",
+      "formato": "zip",
+      "sha256": "804dfdab4b53432577cf569f7dd3f0e547e72b7ec0fb7c03bbeeede4bed61604",
+      "linhas_longas": 406027,
+      "coletado_em": "2026-12-06 20:37:26"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/fevereiro/i_frota_por_uf_municipio_marca_e_modelo_ano_fevereiro_2022.zip/@@download/file": {
+      "competencia": "2022-02",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_fevereiro_2022.zip",
+      "formato": "zip",
+      "sha256": "bbb669976cf53f082a66dd0df251f13b8db69a9627ff387746dc8a00dbd6b736",
+      "linhas_longas": 406795,
+      "coletado_em": "2026-12-06 20:38:28"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/marco/i_frota_por_uf_municipio_marca_e_modelo_ano_marco_2022.zip/@@download/file": {
+      "competencia": "2022-03",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_marco_2022.zip",
+      "formato": "zip",
+      "sha256": "cb74b33ecb8c55389f22a909334e13c1323e5380a8e81e625aaf44fa2822114c",
+      "linhas_longas": 411779,
+      "coletado_em": "2026-12-06 20:38:19"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/abril/i_frota_por_uf_municipio_marca_e_modelo_ano_abril_2022.zip/@@download/file": {
+      "competencia": "2022-04",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_abril_2022.zip",
+      "formato": "zip",
+      "sha256": "477f4e0f069444d5bbf9d7b4b8d03af42334b20b5596f9e22aa787205940a994",
+      "linhas_longas": 413002,
+      "coletado_em": "2026-12-06 20:41:58"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/maio/i_frota_por_uf_municipio_marca_e_modelo_ano_maio_2022.zip/@@download/file": {
+      "competencia": "2022-05",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_maio_2022.zip",
+      "formato": "zip",
+      "sha256": "13062dd62d7050e7ee062303d9481e3126dcc13715421ced3c540f475c0e9bc3",
+      "linhas_longas": 411080,
+      "coletado_em": "2026-12-06 20:42:31"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/junho/i_frota_por_uf_municipio_marca_e_modelo_ano_junho_2022.zip/@@download/file": {
+      "competencia": "2022-06",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_junho_2022.zip",
+      "formato": "zip",
+      "sha256": "eec09d10453b730f699e71d573cbf67b49baca820d2a8725beb05b77b85280cb",
+      "linhas_longas": 412274,
+      "coletado_em": "2026-12-06 20:42:02"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/julho/i_frota_por_uf_municipio_marca_e_modelo_ano_julho_2022.zip/@@download/file": {
+      "competencia": "2022-07",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_julho_2022.zip",
+      "formato": "zip",
+      "sha256": "18d6a7f373e36d6ee0a9d1462d7c9134463e0d76c5378f55f92055cdc66c3eb8",
+      "linhas_longas": 416938,
+      "coletado_em": "2026-12-06 20:43:08"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/agosto/i_frota_por_uf_municipio_marca_e_modelo_ano_agosto_2022.zip/@@download/file": {
+      "competencia": "2022-08",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_agosto_2022.zip",
+      "formato": "zip",
+      "sha256": "3d8b4d9ad69ed40994503931f1798a58e2dd5d33f8e86509c1518fe2dea7085d",
+      "linhas_longas": 416233,
+      "coletado_em": "2026-12-06 20:44:55"
+    },
+    "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/estatisticas/renavam/2022/setembro/i_frota_por_uf_municipio_marca_e_modelo_ano_setembro_2022.zip/@@download/file": {
+      "competencia": "2022-09",
+      "arquivo": "i_frota_por_uf_municipio_marca_e_modelo_ano_setembro_2022.zip",
+      "formato": "zip",
+      "sha256": "bff74d64a2bfa86b8b2291811f28339f6ebc819567f65fb496942d76b39b4cb7",
+      "linhas_longas": 417713,
+      "coletado_em": "2026-12-06 20:47:55"
+    }
+  },
+  "bloco": "marca_modelo",
+  "titulo": "Frota por Município, Marca, Modelo e Combustível",
+  "ultimo_mes_competencia": "2022-09"
+}

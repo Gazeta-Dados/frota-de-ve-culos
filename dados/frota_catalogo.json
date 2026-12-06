@@ -1,0 +1,787 @@
+{
+  "observacao": "Cada bloco é uma visão da mesma frota; não somar blocos nem estoques mensais.",
+  "bases": [
+    {
+      "bloco": "uf_tipo",
+      "fonte": "Senatran / Ministério dos Transportes - Frota de Veículos",
+      "linhas": 63770,
+      "competencias": [
+        "2020-01",
+        "2020-02",
+        "2020-03",
+        "2020-04",
+        "2020-05",
+        "2020-06",
+        "2020-07",
+        "2020-08",
+        "2020-09",
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2021-03",
+        "2021-04",
+        "2021-05",
+        "2021-06",
+        "2021-07",
+        "2021-08",
+        "2021-09",
+        "2021-10",
+        "2021-11",
+        "2021-12",
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2024-02",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-08",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ],
+      "municipios": 0,
+      "colunas": [
+        "fonte",
+        "bloco",
+        "competencia",
+        "ano_ref",
+        "mes_ref",
+        "escopo",
+        "arquivo_origem",
+        "url_arquivo",
+        "uf",
+        "bonde",
+        "categoria",
+        "quantidade",
+        "coluna_24"
+      ],
+      "arquivos": [
+        {
+          "arquivo": "frota_uf_tipo_tabular.json",
+          "linhas": 63770
+        }
+      ]
+    },
+    {
+      "bloco": "municipio_tipo",
+      "fonte": "Senatran / Ministério dos Transportes - Frota de Veículos",
+      "linhas": 142428,
+      "competencias": [
+        "2020-01",
+        "2020-02",
+        "2020-03",
+        "2020-04",
+        "2020-05",
+        "2020-06",
+        "2020-07",
+        "2020-08",
+        "2020-09",
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2021-03",
+        "2021-04",
+        "2021-05",
+        "2021-06",
+        "2021-07",
+        "2021-08",
+        "2021-09",
+        "2021-10",
+        "2021-11",
+        "2021-12",
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-02",
+        "2024-12",
+        "2025-01",
+        "2025-08",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ],
+      "municipios": 78,
+      "colunas": [
+        "fonte",
+        "bloco",
+        "competencia",
+        "ano_ref",
+        "mes_ref",
+        "escopo",
+        "arquivo_origem",
+        "url_arquivo",
+        "uf",
+        "municipio",
+        "categoria",
+        "quantidade"
+      ],
+      "arquivos": [
+        {
+          "arquivo": "frota_municipio_tipo_tabular.json",
+          "linhas": 142428
+        }
+      ]
+    },
+    {
+      "bloco": "combustivel",
+      "fonte": "Senatran / Ministério dos Transportes - Frota de Veículos",
+      "linhas": 73196,
+      "competencias": [
+        "2020-06",
+        "2020-07",
+        "2020-08",
+        "2020-09",
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2021-03",
+        "2021-04",
+        "2021-05",
+        "2021-06",
+        "2021-07",
+        "2021-08",
+        "2021-09",
+        "2021-10",
+        "2021-11",
+        "2021-12",
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-01",
+        "2024-02",
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ],
+      "municipios": 78,
+      "colunas": [
+        "fonte",
+        "bloco",
+        "competencia",
+        "ano_ref",
+        "mes_ref",
+        "escopo",
+        "arquivo_origem",
+        "url_arquivo",
+        "uf",
+        "municipio",
+        "combustivel_veiculo",
+        "categoria",
+        "quantidade"
+      ],
+      "arquivos": [
+        {
+          "arquivo": "frota_combustivel_tabular.json",
+          "linhas": 73196
+        }
+      ]
+    },
+    {
+      "bloco": "ano_fabricacao",
+      "fonte": "Senatran / Ministério dos Transportes - Frota de Veículos",
+      "linhas": 785892,
+      "competencias": [
+        "2020-06",
+        "2020-07",
+        "2020-08",
+        "2020-09",
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2021-03",
+        "2021-04",
+        "2021-05",
+        "2021-06",
+        "2021-07",
+        "2021-08",
+        "2021-09",
+        "2021-10",
+        "2021-11",
+        "2021-12",
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12",
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-01",
+        "2024-02",
+        "2024-04",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ],
+      "municipios": 78,
+      "colunas": [
+        "fonte",
+        "bloco",
+        "competencia",
+        "ano_ref",
+        "mes_ref",
+        "escopo",
+        "arquivo_origem",
+        "url_arquivo",
+        "uf",
+        "municipio",
+        "ano_modelo",
+        "ano_fabricacao_crv",
+        "categoria",
+        "quantidade"
+      ],
+      "arquivos": [
+        {
+          "arquivo": "frota_ano_fabricacao_tabular_parte_001.json",
+          "linhas": 161741
+        },
+        {
+          "arquivo": "frota_ano_fabricacao_tabular_parte_002.json",
+          "linhas": 161232
+        },
+        {
+          "arquivo": "frota_ano_fabricacao_tabular_parte_003.json",
+          "linhas": 165570
+        },
+        {
+          "arquivo": "frota_ano_fabricacao_tabular_parte_004.json",
+          "linhas": 169809
+        },
+        {
+          "arquivo": "frota_ano_fabricacao_tabular_parte_005.json",
+          "linhas": 127540
+        }
+      ]
+    },
+    {
+      "bloco": "marca_modelo",
+      "fonte": "Senatran / Ministério dos Transportes - Frota de Veículos",
+      "linhas": 10781539,
+      "competencias": [
+        "2020-06",
+        "2020-07",
+        "2020-08",
+        "2020-09",
+        "2020-10",
+        "2020-11",
+        "2020-12",
+        "2021-01",
+        "2021-02",
+        "2021-03",
+        "2021-04",
+        "2021-05",
+        "2021-06",
+        "2021-07",
+        "2021-08",
+        "2021-09",
+        "2021-10",
+        "2021-11",
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09"
+      ],
+      "municipios": 78,
+      "colunas": [
+        "fonte",
+        "bloco",
+        "competencia",
+        "ano_ref",
+        "mes_ref",
+        "escopo",
+        "arquivo_origem",
+        "url_arquivo",
+        "uf",
+        "municipio",
+        "marca_modelo",
+        "marca",
+        "modelo",
+        "ano_fabricacao_veiculo_crv",
+        "categoria",
+        "quantidade"
+      ],
+      "arquivos": [
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_001.json",
+          "linhas": 134566
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_002.json",
+          "linhas": 135071
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_003.json",
+          "linhas": 134977
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_004.json",
+          "linhas": 134660
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_005.json",
+          "linhas": 134813
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_006.json",
+          "linhas": 134746
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_007.json",
+          "linhas": 134069
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_008.json",
+          "linhas": 134087
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_009.json",
+          "linhas": 133062
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_010.json",
+          "linhas": 132845
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_011.json",
+          "linhas": 132489
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_012.json",
+          "linhas": 132748
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_013.json",
+          "linhas": 133383
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_014.json",
+          "linhas": 133117
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_015.json",
+          "linhas": 132423
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_016.json",
+          "linhas": 132561
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_017.json",
+          "linhas": 132322
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_018.json",
+          "linhas": 132253
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_019.json",
+          "linhas": 132574
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_020.json",
+          "linhas": 132332
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_021.json",
+          "linhas": 132956
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_022.json",
+          "linhas": 133612
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_023.json",
+          "linhas": 133268
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_024.json",
+          "linhas": 131592
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_025.json",
+          "linhas": 132193
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_026.json",
+          "linhas": 131751
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_027.json",
+          "linhas": 143656
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_028.json",
+          "linhas": 144536
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_029.json",
+          "linhas": 144470
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_030.json",
+          "linhas": 144101
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_031.json",
+          "linhas": 144305
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_032.json",
+          "linhas": 144463
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_033.json",
+          "linhas": 145245
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_034.json",
+          "linhas": 144916
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_035.json",
+          "linhas": 144319
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_036.json",
+          "linhas": 144517
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_037.json",
+          "linhas": 144276
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_038.json",
+          "linhas": 143987
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_039.json",
+          "linhas": 144521
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_040.json",
+          "linhas": 142305
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_041.json",
+          "linhas": 133766
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_042.json",
+          "linhas": 134114
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_043.json",
+          "linhas": 133932
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_044.json",
+          "linhas": 132240
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_045.json",
+          "linhas": 132681
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_046.json",
+          "linhas": 132738
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_047.json",
+          "linhas": 132781
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_048.json",
+          "linhas": 133299
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_049.json",
+          "linhas": 133118
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_050.json",
+          "linhas": 132243
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_051.json",
+          "linhas": 132798
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_052.json",
+          "linhas": 132613
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_053.json",
+          "linhas": 132975
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_054.json",
+          "linhas": 133602
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_055.json",
+          "linhas": 133210
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_056.json",
+          "linhas": 131460
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_057.json",
+          "linhas": 132162
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_058.json",
+          "linhas": 131698
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_059.json",
+          "linhas": 134325
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_060.json",
+          "linhas": 135128
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_061.json",
+          "linhas": 134742
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_062.json",
+          "linhas": 134543
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_063.json",
+          "linhas": 135042
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_064.json",
+          "linhas": 134713
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_065.json",
+          "linhas": 135318
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_066.json",
+          "linhas": 135739
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_067.json",
+          "linhas": 135488
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_068.json",
+          "linhas": 134820
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_069.json",
+          "linhas": 134959
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_070.json",
+          "linhas": 134762
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_071.json",
+          "linhas": 134588
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_072.json",
+          "linhas": 134995
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_073.json",
+          "linhas": 134740
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_074.json",
+          "linhas": 134060
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_075.json",
+          "linhas": 134307
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_076.json",
+          "linhas": 133970
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_077.json",
+          "linhas": 133058
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_078.json",
+          "linhas": 132665
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_079.json",
+          "linhas": 132390
+        },
+        {
+          "arquivo": "frota_marca_modelo_tabular_parte_080.json",
+          "linhas": 81670
+        }
+      ]
+    }
+  ],
+  "blocos_sem_serie": []
+}
