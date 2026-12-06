@@ -1,359 +1,125 @@
 name: Atualizar Frota de Veículos (Senatran)
-
 on:
   schedule:
-    # Toda quarta-feira às 10:00 de Brasília (13:00 UTC). A Senatran publica a frota mensal
-    # sem data fixa; o checkpoint faz as execuções sem novidade terminarem rápido e sem commit.
     - cron: '0 13 * * 3'
   workflow_dispatch:
     inputs:
       bloco:
-        description: 'Qual bloco da frota coletar'
-        required: true
-        default: 'todos'
+        description: 'Bloco da frota'
         type: choice
-        options:
-          - todos
-          - uf_tipo
-          - municipio_tipo
-          - combustivel
-          - ano_fabricacao
-          - marca_modelo
+        default: todos
+        options: [todos, uf_tipo, municipio_tipo, combustivel, ano_fabricacao, marca_modelo]
       modo:
-        description: 'Modo de execução (mensal, historico_completo, teste_rapido, apenas_tabular)'
-        required: true
-        default: 'mensal'
+        description: 'Histórico completo ou atualização recente'
         type: choice
-        options:
-          - mensal
-          - historico_completo
-          - teste_rapido
-          - apenas_tabular
+        default: mensal
+        options: [mensal, historico_completo, teste_rapido, apenas_tabular]
       ano_inicial:
-        description: 'Primeiro ano do histórico (só no modo historico_completo)'
-        required: false
-        default: '2020'
+        description: 'Primeiro ano do histórico'
         type: string
+        default: '2020'
       ignorar_checkpoint:
-        description: 'Baixar de novo arquivos já coletados'
-        required: false
-        default: false
+        description: 'Recoletar meses já concluídos'
         type: boolean
+        default: false
 
 permissions:
   contents: write
-
+concurrency:
+  group: frota-${{ github.ref }}
+  cancel-in-progress: false
 env:
-  MODO_EXECUCAO: ${{ github.event_name == 'schedule' && 'mensal' || inputs.modo }}
+  BLOCO_FROTA: ${{ inputs.bloco || 'todos' }}
+  MODO_EXECUCAO: ${{ inputs.modo || 'mensal' }}
   ANO_INICIAL_HISTORICO: ${{ inputs.ano_inicial || '2020' }}
   IGNORAR_CHECKPOINT: ${{ inputs.ignorar_checkpoint && 'true' || 'false' }}
-  BRANCH: ${{ github.ref_name }}
-  GIT_NOME: 'Robô Frota Senatran'
-  GIT_EMAIL: 'robo@gazeta.dados'
 
 jobs:
-  frota_uf_tipo:
-    name: Frota por UF e Tipo de Veículo
-    if: ${{ github.event_name == 'schedule' || inputs.bloco == 'todos' || inputs.bloco == 'uf_tipo' }}
+  planejar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    env:
-      BLOCO_FROTA: uf_tipo
-
+    outputs:
+      matriz: ${{ steps.matriz.outputs.matriz }}
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
+          python-version: '3.12'
+      - id: matriz
+        run: echo "matriz=$(python planejar_frota.py)" >> "$GITHUB_OUTPUT"
 
-      - name: Instalar dependências
-        run: pip install requests beautifulsoup4 pandas openpyxl xlrd odfpy
-
-      - name: Executar coletor
-        run: |
-          mkdir -p dados
-          python coletor_frota_senatran.py
-
-      - name: Commit e push
-        env:
-          PADRAO: 'dados/frota_uf_tipo_*'
-          MENSAGEM: 'chore(frota): atualizar frota por UF e tipo [skip ci]'
-        run: |
-          git config user.name "$GIT_NOME"
-          git config user.email "$GIT_EMAIL"
-
-          shopt -s nullglob
-          arquivos=($PADRAO)
-          if [ ${#arquivos[@]} -eq 0 ]; then
-            echo "Nenhum arquivo gerado, nada a commitar."
-            exit 0
-          fi
-
-          git add -- "${arquivos[@]}"
-          if git diff --staged --quiet; then
-            echo "Sem mudanças nos dados."
-            exit 0
-          fi
-
-          git commit -m "$MENSAGEM"
-
-          for i in 1 2 3 4 5; do
-            if git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
-              echo "Push feito na tentativa $i."
-              exit 0
-            fi
-            git rebase --abort 2>/dev/null || true
-            echo "Tentativa $i falhou, aguardando..."
-            sleep $((i * 5))
-          done
-
-          echo "::error::Não foi possível fazer push após 5 tentativas."
-          exit 1
-
-  frota_municipio_tipo:
-    name: Frota por Município e Tipo de Veículo (ES)
-    if: ${{ github.event_name == 'schedule' || inputs.bloco == 'todos' || inputs.bloco == 'municipio_tipo' }}
+  coletar:
+    needs: planejar
+    name: Frota ${{ matrix.bloco }} — ${{ matrix.ano }}/${{ matrix.mes }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix: ${{ fromJson(needs.planejar.outputs.matriz) }}
     env:
-      BLOCO_FROTA: municipio_tipo
-
+      BLOCO_FROTA: ${{ matrix.bloco }}
+      ANO_ALVO: ${{ matrix.ano }}
+      MES_ALVO: ${{ matrix.mes }}
+      FROTA_WORKER: 'true'
+      PASTA_DADOS: saida
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
-
-      - name: Instalar dependências
-        run: pip install requests beautifulsoup4 pandas openpyxl xlrd odfpy
-
-      - name: Executar coletor
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pandas openpyxl xlrd odfpy
+      - name: Recuperar checkpoints já publicados
         run: |
-          mkdir -p dados
-          python coletor_frota_senatran.py
+          mkdir -p saida
+          cp dados/frota_*_controle.json saida/ 2>/dev/null || true
+      - name: Coletar somente este período
+        if: ${{ env.MODO_EXECUCAO != 'apenas_tabular' }}
+        run: python coletor_frota_senatran.py
+      - name: Guardar os meses concluídos mesmo se houver falha
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: frota-${{ matrix.bloco }}-${{ matrix.ano }}-${{ matrix.mes }}
+          path: |
+            saida/*.csv
+            saida/*.csv.gz
+            saida/*_controle.json
+          if-no-files-found: warn
+          retention-days: 7
 
-      - name: Commit e push
-        env:
-          PADRAO: 'dados/frota_municipio_tipo_*'
-          MENSAGEM: 'chore(frota): atualizar frota por município e tipo [skip ci]'
-        run: |
-          git config user.name "$GIT_NOME"
-          git config user.email "$GIT_EMAIL"
-
-          shopt -s nullglob
-          arquivos=($PADRAO)
-          if [ ${#arquivos[@]} -eq 0 ]; then
-            echo "Nenhum arquivo gerado, nada a commitar."
-            exit 0
-          fi
-
-          git add -- "${arquivos[@]}"
-          if git diff --staged --quiet; then
-            echo "Sem mudanças nos dados."
-            exit 0
-          fi
-
-          git commit -m "$MENSAGEM"
-
-          for i in 1 2 3 4 5; do
-            if git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
-              echo "Push feito na tentativa $i."
-              exit 0
-            fi
-            git rebase --abort 2>/dev/null || true
-            echo "Tentativa $i falhou, aguardando..."
-            sleep $((i * 5))
-          done
-
-          echo "::error::Não foi possível fazer push após 5 tentativas."
-          exit 1
-
-  frota_combustivel:
-    name: Frota por Combustível (ES)
-    if: ${{ github.event_name == 'schedule' || inputs.bloco == 'todos' || inputs.bloco == 'combustivel' }}
+  publicar:
+    needs: [planejar, coletar]
+    if: ${{ always() && needs.planejar.result == 'success' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    env:
-      BLOCO_FROTA: combustivel
-
+    timeout-minutes: 60
     steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
         with:
-          python-version: '3.11'
-
-      - name: Instalar dependências
-        run: pip install requests beautifulsoup4 pandas openpyxl xlrd odfpy
-
-      - name: Executar coletor
-        run: |
-          mkdir -p dados
-          python coletor_frota_senatran.py
-
-      - name: Commit e push
-        env:
-          PADRAO: 'dados/frota_combustivel_*'
-          MENSAGEM: 'chore(frota): atualizar frota por combustível [skip ci]'
-        run: |
-          git config user.name "$GIT_NOME"
-          git config user.email "$GIT_EMAIL"
-
-          shopt -s nullglob
-          arquivos=($PADRAO)
-          if [ ${#arquivos[@]} -eq 0 ]; then
-            echo "Nenhum arquivo gerado, nada a commitar."
-            exit 0
-          fi
-
-          git add -- "${arquivos[@]}"
-          if git diff --staged --quiet; then
-            echo "Sem mudanças nos dados."
-            exit 0
-          fi
-
-          git commit -m "$MENSAGEM"
-
-          for i in 1 2 3 4 5; do
-            if git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
-              echo "Push feito na tentativa $i."
-              exit 0
-            fi
-            git rebase --abort 2>/dev/null || true
-            echo "Tentativa $i falhou, aguardando..."
-            sleep $((i * 5))
-          done
-
-          echo "::error::Não foi possível fazer push após 5 tentativas."
-          exit 1
-
-  frota_ano_fabricacao:
-    name: Frota por Ano de Fabricação (ES)
-    if: ${{ github.event_name == 'schedule' || inputs.bloco == 'todos' || inputs.bloco == 'ano_fabricacao' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    env:
-      BLOCO_FROTA: ano_fabricacao
-
-    steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
-
-      - name: Instalar dependências
-        run: pip install requests beautifulsoup4 pandas openpyxl xlrd odfpy
-
-      - name: Executar coletor
-        run: |
-          mkdir -p dados
-          python coletor_frota_senatran.py
-
-      - name: Commit e push
-        env:
-          PADRAO: 'dados/frota_ano_fabricacao_*'
-          MENSAGEM: 'chore(frota): atualizar frota por ano de fabricação [skip ci]'
-        run: |
-          git config user.name "$GIT_NOME"
-          git config user.email "$GIT_EMAIL"
-
-          shopt -s nullglob
-          arquivos=($PADRAO)
-          if [ ${#arquivos[@]} -eq 0 ]; then
-            echo "Nenhum arquivo gerado, nada a commitar."
-            exit 0
-          fi
-
-          git add -- "${arquivos[@]}"
-          if git diff --staged --quiet; then
-            echo "Sem mudanças nos dados."
-            exit 0
-          fi
-
-          git commit -m "$MENSAGEM"
-
-          for i in 1 2 3 4 5; do
-            if git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
-              echo "Push feito na tentativa $i."
-              exit 0
-            fi
-            git rebase --abort 2>/dev/null || true
-            echo "Tentativa $i falhou, aguardando..."
-            sleep $((i * 5))
-          done
-
-          echo "::error::Não foi possível fazer push após 5 tentativas."
-          exit 1
-
-  frota_marca_modelo:
-    name: Frota por Cidade, Marca, Modelo e Combustível (ES)
-    if: ${{ github.event_name == 'schedule' || inputs.bloco == 'todos' || inputs.bloco == 'marca_modelo' }}
-    runs-on: ubuntu-latest
-    # Arquivo nacional grande; no histórico completo pode levar bastante tempo
-    timeout-minutes: 120
-    env:
-      BLOCO_FROTA: marca_modelo
-
-    steps:
-      - name: Baixar repositório
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4 pandas openpyxl xlrd odfpy
+      - uses: actions/download-artifact@v8
         with:
-          python-version: '3.11'
-
-      - name: Instalar dependências
-        run: pip install requests beautifulsoup4 pandas openpyxl xlrd odfpy
-
-      - name: Executar coletor
+          pattern: frota-*
+          path: parciais
+          merge-multiple: false
+      - name: Preservar histórico e gerar JSONs
+        run: python consolidar_frota.py --parciais parciais --dados dados
+      - name: Publicar uma única vez
         run: |
-          mkdir -p dados
-          python coletor_frota_senatran.py
-
-      - name: Commit e push
-        env:
-          PADRAO: 'dados/frota_marca_modelo_*'
-          MENSAGEM: 'chore(frota): atualizar frota por cidade, marca, modelo e combustível [skip ci]'
-        run: |
-          git config user.name "$GIT_NOME"
-          git config user.email "$GIT_EMAIL"
-
-          shopt -s nullglob
-          arquivos=($PADRAO)
-          if [ ${#arquivos[@]} -eq 0 ]; then
-            echo "Nenhum arquivo gerado, nada a commitar."
-            exit 0
-          fi
-
-          git add -- "${arquivos[@]}"
+          git config user.name 'Robô Frota Senatran'
+          git config user.email 'robo@gazeta.dados'
+          git add dados/
           if git diff --staged --quiet; then
-            echo "Sem mudanças nos dados."
-            exit 0
+            echo 'Sem alterações.'
+          else
+            git commit -m 'chore(frota): consolidar coleta e JSONs tabulares [skip ci]'
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
-
-          git commit -m "$MENSAGEM"
-
-          for i in 1 2 3 4 5; do
-            if git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
-              echo "Push feito na tentativa $i."
-              exit 0
-            fi
-            git rebase --abort 2>/dev/null || true
-            echo "Tentativa $i falhou, aguardando..."
-            sleep $((i * 5))
-          done
-
-          echo "::error::Não foi possível fazer push após 5 tentativas."
+      - name: Sinalizar coleta incompleta
+        if: ${{ needs.coletar.result != 'success' }}
+        run: |
+          echo '::error::Alguns períodos falharam; os concluídos foram preservados. Repita sem ignorar checkpoints.'
           exit 1
